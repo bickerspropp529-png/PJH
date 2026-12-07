@@ -4,25 +4,51 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>机场评测 · 阿豪评测</title>
+<meta name="description" content="阿豪评测收录的精选产品评测列表，附稳定性、速度与性价比对比（演示模板，数据为示例）。">
 <meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.jiajichang.co/reviews.html">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
 <style>
-:root{--bg:#fff7f1;--card:#fff;--line:#ffe3d1;--ink:#2a170c;--ink2:#6b4a37;--muted:#a08272;--orange:#f97316;--orange-d:#ea580c;--soft:#fff0e4}
+:root{--bg:#fff7f1;--card:#fff;--line:#ffe3d1;--ink:#2a170c;--ink2:#6b4a37;--muted:#a08272;--orange:#f97316;--orange-d:#ea580c;--soft:#fff0e4;--grad:linear-gradient(135deg,#fb923c,#f97316);--shadow:0 10px 28px rgba(249,115,22,.10)}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;min-height:100vh;display:grid;place-items:center;padding:24px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:40px 34px;max-width:560px;text-align:center;box-shadow:0 10px 28px rgba(249,115,22,.10)}
-.badge{display:inline-block;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:16px}
-h1{font-size:24px;margin-bottom:12px}
-p{color:var(--ink2);font-size:14px;margin-bottom:22px}
-a.back{display:inline-flex;gap:6px;align-items:center;background:var(--orange);color:#fff;font-weight:700;text-decoration:none;padding:11px 22px;border-radius:11px}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.back{display:inline-flex;gap:6px;align-items:center;background:var(--soft);color:var(--orange-d);font-weight:700;text-decoration:none;padding:10px 18px;border-radius:11px;border:1px solid var(--line)}
+h1{font-size:28px;font-weight:900;margin-bottom:8px}
+.lead{color:var(--ink2);font-size:14px;max-width:620px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);display:block;text-decoration:none;color:inherit}
+.card .row{display:flex;gap:13px;align-items:center;margin-bottom:10px}
+.card .emo{width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-size:23px;color:#fff;flex:none}
+.card h3{font-size:17px;font-weight:900}
+.card .sub{font-size:12px;color:var(--muted)}
+.card p{font-size:13px;color:var(--ink2)}
+.card .go{margin-top:12px;font-size:13px;font-weight:700;color:var(--orange-d)}
+.note{margin-top:26px;font-size:12px;color:var(--muted)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="box">
-  <span class="badge">内容筹备中</span>
+<div class="wrap">
+  <div class="top">
+    <a class="back" href="/">← 返回首页</a>
+  </div>
   <h1>机场评测</h1>
-  <p>本页内容正在整理，稍后更新。当前为演示模板，所列信息均为示例占位。</p>
-  <a class="back" href="/">← 返回首页</a>
+  <p class="lead">按稳定性、速度、价格与售后四维跟踪记录，以下为已收录的评测条目（演示模板，品牌与评分为示例占位，不构成购买建议）。</p>
+  <div class="grid">
+    <a class="card" href="reviews/review-yuntu.html"><div class="row"><span class="emo">🗺️</span><div><h3>示例云图</h3><div class="sub">专线接入 · 1倍率透明计费</div></div></div><p>金融级专线，倍率与套餐结构标注清晰。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-jiuyun.html"><div class="row"><span class="emo">☁️</span><div><h3>示例九云</h3><div class="sub">海外中转 · 低价档位</div></div></div><p>入门价位，适合先小流量试用观察。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-shunyun.html"><div class="row"><span class="emo">⚡</span><div><h3>示例云帆</h3><div class="sub">中转+专线 · 套餐灵活</div></div></div><p>节点档位较多，套餐选择空间大。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-huanyuyun.html"><div class="row"><span class="emo">🌏</span><div><h3>示例寰宇</h3><div class="sub">专线 · 不限时套餐</div></div></div><p>主打低延迟与三网优化表现。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-baoyun.html"><div class="row"><span class="emo">☁️</span><div><h3>示例宝云</h3><div class="sub">海外中转 · 低价套餐</div></div></div><p>入门向产品，长期稳定性待观察。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-lumo.html"><div class="row"><span class="emo">🔮</span><div><h3>示例品牌 A</h3><div class="sub">新上榜 · 动态倍率设计</div></div></div><p>2026 年新收录条目，线路与套餐待持续复核。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-jielianyun.html"><div class="row"><span class="emo">⚡</span><div><h3>示例极连云</h3><div class="sub">专线 · 多端适配</div></div></div><p>专线类条目，主打全场景稳定表现。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-jindou.html"><div class="row"><span class="emo">☁️</span><div><h3>示例筋斗</h3><div class="sub">专线 · 低价套餐</div></div></div><p>性价比档位，适合预算有限的用户对照参考。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-jisu.html"><div class="row"><span class="emo">⚡</span><div><h3>示例极速</h3><div class="sub">精品线路 · 多地区节点</div></div></div><p>节点覆盖较广，晚高峰表现待实测复核。</p><div class="go">查看评测 →</div></a>
+    <a class="card" href="reviews/review-kunpeng.html"><div class="row"><span class="emo">🦅</span><div><h3>示例鲲鹏</h3><div class="sub">大流量 · 试用门槛低</div></div></div><p>低门槛试用档，大流量套餐折算单价更低。</p><div class="go">查看评测 →</div></a>
+  </div>
+  <p class="note">本页所有品牌名称、评分、价格与优惠码均为示例占位数据，不构成任何购买建议。正式内容请以核实后的真实信息为准。</p>
 </div>
 </body>
 </html>
