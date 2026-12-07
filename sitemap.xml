@@ -199,6 +199,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://www.jiajichang.co/rankings.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.jiajichang.co/reviews.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -271,7 +277,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.jiajichang.co/reviews/review-jilianyun.html</loc>
+    <loc>https://www.jiajichang.co/reviews/review-jielianyun.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
