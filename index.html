@@ -3,147 +3,186 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>阿豪评测 · 2026 精选榜单与真实测评</title>
-<meta name="description" content="阿豪评测：按稳定性、速度、价格、售后四维评分的精选榜单（演示模板，数据为示例）。">
+<title>阿豪评测 · 2026 精选榜单、真实测评与选购指南</title>
+<meta name="description" content="阿豪评测：按稳定性、速度、价格、售后四维评分的精选榜单与选购指南，附横向对比、新手教程与常见问题排查（演示模板，数据为示例）。">
+<meta name="keywords" content="评测榜单, 选购指南, 横向对比, 新手教程, 阿豪评测">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="阿豪评测 · 2026 精选榜单与真实测评">
+<meta property="og:description" content="四维评分精选榜单，附对比表、新手教程与常见问题排查。">
+<meta property="og:type" content="website">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "阿豪评测",
+  "description": "四维评分精选榜单与选购指南",
+  "inLanguage": "zh-CN"
+}
+</script>
 <style>
 :root{
-  --bg:#0a0e1a;
-  --bg2:#0f1524;
-  --card:#151c2e;
-  --card2:#1a2236;
-  --line:#242e46;
-  --ink:#eef2f8;
-  --ink2:#a9b3c9;
-  --muted:#7c869e;
-  --primary:#7c6cf0;
-  --primary2:#6366f1;
-  --primary-soft:rgba(124,108,240,.16);
-  --green:#22c55e;
-  --green-soft:rgba(34,197,94,.14);
-  --amber:#f59e0b;
+  --bg:#fff7f1;
+  --bg2:#ffeedd;
+  --card:#ffffff;
+  --line:#ffe3d1;
+  --ink:#2a170c;
+  --ink2:#6b4a37;
+  --muted:#a08272;
   --orange:#f97316;
-  --teal:#22d3a0;
+  --orange-d:#ea580c;
+  --amber:#f59e0b;
+  --soft:#fff0e4;
+  --grad:linear-gradient(135deg,#fb923c,#f97316);
+  --green:#16a34a;
+  --red:#dc2626;
   --radius:18px;
-  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --shadow:0 10px 28px rgba(249,115,22,.10);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+  radial-gradient(520px 380px at 8% -6%,rgba(251,146,60,.18),transparent 70%),
+  radial-gradient(560px 420px at 96% 12%,rgba(245,158,11,.16),transparent 70%),
+  radial-gradient(480px 360px at 50% 108%,rgba(249,115,22,.12),transparent 70%)}
 a{color:inherit;text-decoration:none}
-.container{max-width:1180px;margin:0 auto;padding:0 20px}
+.container{max-width:1280px;margin:0 auto;padding:0 20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:700;border-radius:11px;padding:10px 18px;font-size:14px;cursor:pointer;border:0;transition:.2s;font-family:inherit}
-.btn-buy{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;box-shadow:0 6px 16px rgba(99,102,241,.3)}
-.btn-detail{background:var(--card2);color:var(--ink2);border:1px solid var(--line)}
-.btn-detail:hover{border-color:var(--primary);color:var(--ink)}
-.btn-ghost{background:transparent;color:var(--ink2);border:1px solid var(--line)}
+.btn-buy{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(249,115,22,.32)}
+.btn-detail{background:var(--soft);color:var(--orange-d);border:1px solid var(--line)}
+.btn-detail:hover{border-color:var(--orange)}
+.btn-ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--orange)}
 .tag{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px}
 
 /* ===== 导航 ===== */
-header.nav{position:sticky;top:0;z-index:50;background:rgba(10,14,26,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(255,247,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px}
-.logo-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--primary),var(--primary2));display:grid;place-items:center;color:#fff;font-size:16px}
+.logo-mark{width:34px;height:34px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:16px}
 .nav-links{display:flex;gap:26px;font-size:14px;color:var(--ink2)}
-.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover{color:var(--orange-d)}
 .nav-static{color:var(--muted);cursor:default}
 .nav-toggle{display:none;background:none;border:0;font-size:22px;cursor:pointer;color:var(--ink)}
 
 /* ===== Hero ===== */
-.hero{position:relative;overflow:hidden;padding:60px 0 40px}
-.hero::before{content:"";position:absolute;width:420px;height:420px;background:radial-gradient(circle,rgba(124,108,240,.18),transparent 70%);top:-160px;right:-100px;pointer-events:none}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--primary-soft);color:#c4bcfc;font-size:13px;font-weight:700;padding:7px 16px;border-radius:999px;margin-bottom:20px}
+.hero{position:relative;overflow:hidden;padding:54px 0 34px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:700;padding:7px 16px;border-radius:999px;margin-bottom:20px}
 .hero h1{font-size:clamp(28px,4.4vw,42px);font-weight:900;line-height:1.3;margin-bottom:16px}
-.hero h1 .grad{background:linear-gradient(120deg,#a78bfa,var(--primary));-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-sub{color:var(--ink2);font-size:16px;max-width:600px;margin-bottom:14px}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:var(--ink2);font-size:16px;max-width:620px;margin-bottom:14px}
 .hero-note{color:var(--muted);font-size:13px;margin-bottom:26px}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:32px}
 .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:680px}
-.hstat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center}
-.hstat b{display:block;font-size:26px;font-weight:900;color:#fff}
+.hstat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;box-shadow:var(--shadow)}
+.hstat b{display:block;font-size:26px;font-weight:900;color:var(--orange-d)}
 .hstat span{font-size:13px;color:var(--muted)}
 
-/* ===== 区块标题 ===== */
-section{padding:46px 0}
-.sec-head{margin-bottom:26px}
-.sec-head .kicker{font-size:12px;font-weight:700;color:var(--primary);letter-spacing:1px}
+/* ===== 三栏布局 ===== */
+.layout{display:grid;grid-template-columns:280px 1fr 280px;gap:24px;align-items:start;padding-bottom:20px}
+.side{display:flex;flex-direction:column;gap:20px;position:sticky;top:84px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.panel h2{font-size:15px;font-weight:900;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.panel h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.side-item{padding:13px 0;border-top:1px dashed var(--line)}
+.side-item:first-of-type{border-top:0;padding-top:2px}
+.side-item .meta{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.side-item .s-tag{font-size:11px;font-weight:700;color:var(--orange-d);background:var(--soft);padding:2px 9px;border-radius:7px}
+.side-item time{font-size:11px;color:var(--muted)}
+.side-item h3{font-size:14px;font-weight:700;line-height:1.5;margin-bottom:4px}
+.side-item h3 a:hover{color:var(--orange-d)}
+.side-item p{font-size:12px;color:var(--muted)}
+.rank-list{list-style:none}
+.rank-list li{display:flex;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:13px}
+.rank-list li:first-child{border-top:0}
+.rank-list .no{width:22px;height:22px;border-radius:8px;background:var(--soft);color:var(--orange-d);font-weight:800;display:grid;place-items:center;font-size:12px;flex:none}
+.timeline{list-style:none}
+.timeline li{padding:10px 0;border-top:1px dashed var(--line);font-size:13px;color:var(--ink2)}
+.timeline li:first-child{border-top:0}
+.timeline time{display:block;font-size:11px;color:var(--muted)}
+
+/* ===== 区块 ===== */
+section{padding:34px 0}
+.sec-head{margin-bottom:22px}
+.sec-head .kicker{font-size:12px;font-weight:700;color:var(--orange);letter-spacing:1px}
 .sec-head h2{font-size:clamp(22px,3vw,28px);font-weight:900;margin:6px 0 8px}
 .sec-head p{color:var(--muted);max-width:580px}
 
 /* ===== 公告 ===== */
 .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .news-card .meta{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.n-new{background:var(--green-soft);color:var(--green)}
-.n-hot{background:rgba(249,115,22,.14);color:var(--orange)}
-.n-update{background:var(--primary-soft);color:#c4bcfc}
+.n-new{background:#dcfce7;color:var(--green)}
+.n-hot{background:#ffedd5;color:var(--orange-d)}
+.n-update{background:var(--soft);color:var(--orange-d)}
 .news-card time{font-size:12px;color:var(--muted)}
 .news-card h3{font-size:15px;margin-bottom:8px;line-height:1.5}
-.news-card h3 a:hover{color:var(--primary)}
+.news-card h3 a:hover{color:var(--orange-d)}
 .news-card p{font-size:13px;color:var(--ink2)}
-.news-card .code{font-weight:700;color:var(--orange)}
+.news-card .code{font-weight:700;color:var(--orange-d)}
 
 /* ===== 筛选 ===== */
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
 .tab{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:9px 17px;font-size:14px;cursor:pointer;color:var(--ink2);transition:.2s;font-family:inherit}
-.tab.active{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;border-color:transparent}
+.tab.active{background:var(--grad);color:#fff;border-color:transparent}
 
 /* ===== 榜单卡片 ===== */
-.picks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pick{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s}
-.pick:hover{transform:translateY(-4px);border-color:#33405f}
+.picks{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.pick{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s;box-shadow:var(--shadow)}
+.pick:hover{transform:translateY(-4px);border-color:#ffc9a3}
 .pick.hide{display:none}
 .pick-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
 .pick-id{display:flex;gap:13px}
-.pick-icon{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:25px;flex:none}
-.pi-1{background:linear-gradient(135deg,#7c6cf0,#5b4fd6)}
-.pi-2{background:linear-gradient(135deg,#22d3a0,#0ea783)}
-.pi-3{background:linear-gradient(135deg,#a855f7,#7c3aed)}
-.pi-4{background:linear-gradient(135deg,#f59e0b,#ea8600)}
-.pi-5{background:linear-gradient(135deg,#22d3ee,#0891b2)}
-.pi-6{background:linear-gradient(135deg,#f97316,#ea580c)}
+.pick-icon{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:25px;flex:none;color:#fff}
+.pi-1{background:linear-gradient(135deg,#fb923c,#ea580c)}
+.pi-2{background:linear-gradient(135deg,#fbbf24,#f59e0b)}
+.pi-3{background:linear-gradient(135deg,#fdba74,#f97316)}
+.pi-4{background:linear-gradient(135deg,#f59e0b,#d97706)}
+.pi-5{background:linear-gradient(135deg,#fb7185,#f43f5e)}
+.pi-6{background:linear-gradient(135deg,#f97316,#c2410c)}
 .pi-7{background:linear-gradient(135deg,#34d399,#059669)}
 .pi-8{background:linear-gradient(135deg,#60a5fa,#2563eb)}
 .pick-id h3{font-size:18px;font-weight:900}
 .pick-id .sub{font-size:12px;color:var(--muted)}
-.badge{font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--primary-soft);color:#c4bcfc;white-space:nowrap}
-.badge.gold{background:linear-gradient(135deg,var(--amber),#f97316);color:#fff}
+.badge{font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--orange-d);white-space:nowrap}
+.badge.gold{background:var(--grad);color:#fff}
 .status{font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px;color:var(--green);margin:2px 0 10px}
 .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
 .status.warn{color:var(--amber)}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
-.tags span{font-size:12px;background:var(--card2);color:var(--ink2);padding:4px 10px;border-radius:8px}
+.tags span{font-size:12px;background:var(--soft);color:var(--ink2);padding:4px 10px;border-radius:8px}
 .score-line{display:flex;align-items:center;gap:10px;margin:12px 0}
 .stars{color:var(--amber);letter-spacing:1px;font-size:14px}
-.score-line .score{font-weight:900;font-size:19px;color:#fff}
+.score-line .score{font-weight:900;font-size:19px;color:var(--orange-d)}
 .score-line .den{color:var(--muted);font-size:13px;font-weight:400}
 .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.metric{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
-.metric b{display:block;font-size:14px;font-weight:800;color:var(--teal)}
+.metric{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.metric b{display:block;font-size:14px;font-weight:800;color:var(--orange-d)}
 .metric span{font-size:11px;color:var(--muted)}
 .pick-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
-.price{font-weight:900;font-size:19px;color:#fff}
+.price{font-weight:900;font-size:19px;color:var(--ink)}
 .price small{color:var(--muted);font-weight:400;font-size:12px}
 .pick-actions{display:flex;gap:9px}
 
-/* ===== 公告提示 ===== */
-.notice{background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.3);border-left:4px solid var(--amber);border-radius:var(--radius);padding:22px 24px;margin-bottom:22px}
-.notice h3{font-size:16px;color:var(--amber);margin-bottom:10px}
+/* ===== 提示 ===== */
+.notice{background:#fffbeb;border:1px solid #fde68a;border-left:4px solid var(--amber);border-radius:var(--radius);padding:22px 24px;margin-bottom:22px}
+.notice h3{font-size:16px;color:#b45309;margin-bottom:10px}
 .notice ol{padding-left:20px;color:var(--ink2);font-size:14px}
 .notice li{margin:6px 0}
 .meta-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:16px 0}
 
 /* ===== 文章 ===== */
 .blog-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.blog-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.blog-box h3{font-size:16px;margin-bottom:16px}
+.blog-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.blog-box h2{font-size:16px;margin-bottom:16px}
 .blog-item{padding:15px 0;border-top:1px solid var(--line)}
 .blog-item:first-of-type{border-top:0;padding-top:2px}
 .blog-item .b-meta{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.blog-item .b-tag{font-size:12px;font-weight:700;color:#c4bcfc;background:var(--primary-soft);padding:2px 10px;border-radius:8px}
+.blog-item .b-tag{font-size:12px;font-weight:700;color:var(--orange-d);background:var(--soft);padding:2px 10px;border-radius:8px}
 .blog-item time{font-size:12px;color:var(--muted)}
-.blog-item h4{font-size:15px;margin-bottom:6px}
-.blog-item h4 a:hover{color:var(--primary)}
+.blog-item h3{font-size:15px;margin-bottom:6px}
+.blog-item h3 a:hover{color:var(--orange-d)}
 .blog-item p{font-size:13px;color:var(--muted)}
 
 /* ===== 对比表 ===== */
@@ -153,37 +192,37 @@ th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
 th{background:var(--bg2);font-weight:700;font-size:13px;color:var(--ink2)}
 tr:last-child td{border-bottom:0}
 td .ok{color:var(--green);font-weight:700}
-.grade{font-weight:800;color:#c4bcfc}
+.grade{font-weight:800;color:var(--orange-d)}
 
 /* ===== 场景 ===== */
 .scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.scene-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s}
-.scene-card:hover{border-color:var(--primary);transform:translateY(-3px)}
+.scene-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s;box-shadow:var(--shadow)}
+.scene-card:hover{border-color:var(--orange);transform:translateY(-3px)}
 .scene-card .emo{font-size:30px;margin-bottom:10px}
 .scene-card h3{font-size:16px;margin-bottom:6px}
 .scene-card p{font-size:13px;color:var(--muted)}
 
 /* ===== 指南 ===== */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .step .emo{font-size:26px;margin-bottom:12px}
 .step h3{font-size:16px;margin-bottom:8px}
 .step p{font-size:13px;color:var(--ink2)}
 
 /* ===== 主编精选 ===== */
 .pick2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pick2{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.pick2{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
 .pick2 .medal{font-size:28px;margin-bottom:10px}
 .pick2 h3{font-size:19px;font-weight:900;margin-bottom:6px}
 .pick2 .sub{font-size:13px;color:var(--muted);margin-bottom:12px}
 .pick2 ul{list-style:none;margin-bottom:16px}
 .pick2 li{font-size:14px;color:var(--ink2);padding:4px 0}
 .pick2 li::before{content:"✓";color:var(--green);font-weight:700;margin-right:8px}
-.pick2 .code{font-weight:700;color:var(--orange)}
+.pick2 .code{font-weight:700;color:var(--orange-d)}
 
 /* ===== FAQ ===== */
 .faq-list{max-width:820px;margin:0 auto}
-.faq-item{background:var(--card);border:1px solid var(--line);border-radius:15px;margin-bottom:13px;overflow:hidden}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:15px;margin-bottom:13px;overflow:hidden;box-shadow:var(--shadow)}
 .faq-q{width:100%;background:none;border:0;padding:19px 23px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px;font-weight:700;cursor:pointer;text-align:left;color:var(--ink);font-family:inherit}
 .faq-q .arrow{transition:.2s;color:var(--muted)}
 .faq-item.open .arrow{transform:rotate(180deg)}
@@ -192,9 +231,9 @@ td .ok{color:var(--green);font-weight:700}
 
 /* ===== 预警 ===== */
 .warn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.warn-card{background:rgba(220,38,38,.08);border:1px solid rgba(220,38,38,.3);border-left:4px solid var(--red,#dc2626);border-radius:var(--radius);padding:22px}
+.warn-card{background:#fef2f2;border:1px solid #fecaca;border-left:4px solid var(--red);border-radius:var(--radius);padding:22px}
 .warn-card time{font-size:12px;color:var(--muted)}
-.warn-card h3{font-size:15px;margin:8px 0;color:#f87171}
+.warn-card h3{font-size:15px;margin:8px 0;color:var(--red)}
 .warn-card p{font-size:13px;color:var(--ink2)}
 
 /* ===== 页脚 ===== */
@@ -205,18 +244,23 @@ footer{border-top:1px solid var(--line);padding:34px 0 26px;margin-top:20px}
 .reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
 .reveal.in{opacity:1;transform:none}
 
+@media (max-width:1100px){
+  .layout{grid-template-columns:1fr}
+  .side{position:static;order:2}
+  .main-col{order:1}
+}
 @media (max-width:960px){
-  .news-grid,.picks,.scene-grid,.pick2-grid{grid-template-columns:1fr 1fr}
+  .news-grid,.scene-grid,.pick2-grid{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:repeat(2,1fr)}
-  .blog-cols{grid-template-columns:1fr}
+  .blog-cols,.picks{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   .nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;padding:18px 20px;border-bottom:1px solid var(--line);gap:16px}
   .nav-links.show{display:flex}
   .nav-toggle{display:block}
-  .news-grid,.picks,.scene-grid,.pick2-grid,.steps{grid-template-columns:1fr}
+  .news-grid,.scene-grid,.pick2-grid,.steps{grid-template-columns:1fr}
   .hero-stats{grid-template-columns:1fr}
-  section{padding:34px 0}
+  section{padding:28px 0}
 }
 </style>
 </head>
@@ -229,7 +273,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 26px;margin-top:20px}
       <span class="logo-mark">豪</span>
       <span>阿豪评测</span>
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
       <a href="#picks">精选榜单</a>
       <a href="#blog">入门教程</a>
       <a href="#compare">横向对比</a>
@@ -262,472 +306,524 @@ footer{border-top:1px solid var(--line);padding:34px 0 26px;margin-top:20px}
   </div>
 </div>
 
-<!-- ===== 最新公告 ===== -->
-<section id="news">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>🔔 最新公告</h2>
-    </div>
-    <div class="news-grid">
-      <article class="news-card">
-        <div class="meta"><span class="tag n-new">NEW</span><time>12月3日</time></div>
-        <h3><a href="#picks">【12月新增】示例品牌 A 评测：套餐设计灵活，日常使用省心</a></h3>
-        <p>2026 年新上榜产品，线路与套餐结构清晰。示例价 ¥29/月起，优惠码 <span class="code">demo10</span> 立减 ¥10。</p>
-      </article>
-      <article class="news-card">
-        <div class="meta"><span class="tag n-hot">HOT</span><time>12月2日</time></div>
-        <h3><a href="#blog">【12月整理】兼容主流客户端的优质产品清单（附对比与指南）</a></h3>
-        <p>附对比表格、导入教程与选购指南，覆盖各价位段，新手可按预算对号入座。</p>
-      </article>
-      <article class="news-card">
-        <div class="meta"><span class="tag n-update">UPDATE</span><time>11月30日</time></div>
-        <h3><a href="#picks">【11月复核】示例品牌 B：专线线路，多平台内容适配良好</a></h3>
-        <p>采用专线与中转优化，晚高峰实测表现稳定。示例价 ¥15/月起，不限设备数。</p>
-      </article>
-    </div>
-  </div>
-</section>
+<div class="container layout">
 
-<!-- ===== 精选榜单 ===== -->
-<section id="picks">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>2026 年精选推荐</h2>
-      <p>经过持续追踪，以下产品在稳定性、速度与性价比方面综合表现最佳（示例数据）。</p>
+  <!-- ===== 左侧栏：热议话题 ===== -->
+  <aside class="side" aria-label="热议话题">
+    <div class="panel">
+      <h2><span class="dot"></span>🔥 热议话题</h2>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">娱乐</span><time>12月6日</time></div>
+        <h3><a href="#blog">某新片预告发布，影迷热议阵容与剧情走向（示例）</a></h3>
+        <p>预告上线后社交平台讨论量攀升，本期梳理观众最关心的几个看点。</p>
+      </article>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">明星</span><time>12月5日</time></div>
+        <h3><a href="#blog">年度颁奖礼红毯造型盘点，这些搭配最出片（示例）</a></h3>
+        <p>从配色到版型，聊聊红毯造型里值得借鉴的思路。</p>
+      </article>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">影视</span><time>12月4日</time></div>
+        <h3><a href="#blog">热门剧集第二季官宣，档期与看点一览（示例）</a></h3>
+        <p>续集回归信息汇总，附首播时间与主要角色回顾。</p>
+      </article>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">音乐</span><time>12月3日</time></div>
+        <h3><a href="#blog">新专辑上线后话题热度攀升，口碑分化引讨论（示例）</a></h3>
+        <p>整理乐评区里认可度较高与争议较大的曲目。</p>
+      </article>
     </div>
-
-    <div class="notice">
-      <h3>⚠️ 购买前必看：防风险三原则</h3>
-      <ol>
-        <li>坚持<strong>月付</strong>，不一次性囤积长期套餐；</li>
-        <li>准备<strong>至少 2 家</strong>备用方案，避免单点故障；</li>
-        <li>单次充值不超过 <strong>¥100</strong>，降低突发风险。</li>
+    <div class="panel">
+      <h2><span class="dot"></span>📌 本周热议榜</h2>
+      <ol class="rank-list">
+        <li><span class="no">1</span><a href="#picks">本月榜单更新解读：评分怎么变的</a></li>
+        <li><span class="no">2</span><a href="#picks">性价比档位怎么挑不踩坑</a></li>
+        <li><span class="no">3</span><a href="#guide">新手入手前必看的四件事</a></li>
+        <li><span class="no">4</span><a href="#faq">连不上时的常见问题排查</a></li>
       </ol>
     </div>
+  </aside>
 
-    <div class="meta-row">
-      <span>🔄 <b>公平轮换</b>：排名每天 0 点更新 · 下次更新：2026-12-07</span>
-      <span>🔒 <b>独立声明</b>：排序基于长期跟踪记录，不接受付费改分。</span>
-    </div>
+  <!-- ===== 主内容 ===== -->
+  <main class="main-col">
 
-    <div class="tabs" id="tabs">
-      <button class="tab active" data-filter="all">全部</button>
-      <button class="tab" data-filter="line">专线线路</button>
-      <button class="tab" data-filter="value">高性价比</button>
-      <button class="tab" data-filter="heavy">大流量</button>
-      <button class="tab" data-filter="lite">新手友好</button>
-    </div>
-
-    <div class="picks">
-      <!-- 1 -->
-      <article class="pick reveal" id="card-1" data-tag="line">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-1">🌍</span>
-            <div><h3>示例寰宇</h3><div class="sub">IPLC 专线 · 不限时套餐</div></div>
-          </div>
-          <span class="badge gold">编辑推荐 #1</span>
-        </div>
-        <div class="status">新测评</div>
-        <div class="tags"><span>IPLC 专线</span><span>不限时流量</span><span>三网优化</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.8</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>12ms</b><span>参考延迟</span></div>
-          <div class="metric"><b>780+</b><span>实测 Mbps</span></div>
-          <div class="metric"><b>三网优化</b><span>线路特征</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥28<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-1">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2 -->
-      <article class="pick reveal" id="card-2" data-tag="value">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-2">☁️</span>
-            <div><h3>示例九云</h3><div class="sub">海外中转 · 主流协议 · 超低价</div></div>
-          </div>
-          <span class="badge">推荐 #2</span>
-        </div>
-        <div class="status">正常运行</div>
-        <div class="tags"><span>海外中转</span><span>AI 适配</span><span>超低价</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.7</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-          <div class="metric"><b>280+</b><span>晚高峰 Mbps</span></div>
-          <div class="metric"><b>待观察</b><span>长期稳定性</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥6<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-2">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3 -->
-      <article class="pick reveal" id="card-3" data-tag="line">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-3">🗺️</span>
-            <div><h3>示例云图</h3><div class="sub">专线接入 · 1 倍率无陷阱</div></div>
-          </div>
-          <span class="badge">推荐 #3</span>
-        </div>
-        <div class="status">强烈推荐</div>
-        <div class="tags"><span>专线接入</span><span>倍率透明</span><span>优惠码 demo88</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.2</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>低延迟</b><span>专线接入</span></div>
-          <div class="metric"><b>稳定</b><span>24H 保证</span></div>
-          <div class="metric"><b>1x</b><span>节点倍率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥20<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-3">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 4 -->
-      <article class="pick reveal" id="card-4" data-tag="value lite">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-4">🦅</span>
-            <div><h3>示例鲲鹏</h3><div class="sub">1 元套餐 · 全站极速 1 倍率</div></div>
-          </div>
-          <span class="badge">推荐 #4</span>
-        </div>
-        <div class="status">性价比 #1</div>
-        <div class="tags"><span>1 元试用</span><span>AI 适配</span><span>1.0 倍率</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.1</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>1 元</b><span>试用套餐</span></div>
-          <div class="metric"><b>99GB</b><span>12 元/月</span></div>
-          <div class="metric"><b>1.0x</b><span>全站倍率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥1<small>起/月</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-4">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 5 -->
-      <article class="pick reveal" id="card-5" data-tag="line">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-5">⚡</span>
-            <div><h3>示例云帆</h3><div class="sub">专线 · 套餐灵活 · 年付实惠</div></div>
-          </div>
-          <span class="badge">推荐 #5</span>
-        </div>
-        <div class="status">正常运行</div>
-        <div class="tags"><span>专线</span><span>节点丰富</span><span>年付实惠</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.0</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>35ms</b><span>平均延迟</span></div>
-          <div class="metric"><b>700+</b><span>晚高峰 Mbps</span></div>
-          <div class="metric"><b>99.2%</b><span>30 日可用率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥16<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-5">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 6 -->
-      <article class="pick reveal" id="card-6" data-tag="line">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-6">⚡</span>
-            <div><h3>示例极速</h3><div class="sub">三网精品 · 主流协议</div></div>
-          </div>
-          <span class="badge">推荐 #6</span>
-        </div>
-        <div class="status">正常运行</div>
-        <div class="tags"><span>精品线路</span><span>原生 IP</span><span>28+ 地区</span></div>
-        <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.9</span><span class="den">/ 10.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-          <div class="metric"><b>900+</b><span>晚高峰 Mbps</span></div>
-          <div class="metric"><b>99.5%</b><span>30 日可用率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥30<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-6">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 7 -->
-      <article class="pick reveal" id="card-7" data-tag="heavy">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-7">☁️</span>
-            <div><h3>示例筋斗</h3><div class="sub">专线 · 三网优化 · 原生 IP</div></div>
-          </div>
-          <span class="badge">性价比 #2</span>
-        </div>
-        <div class="status">资料收录</div>
-        <div class="tags"><span>专线</span><span>多端适配</span><span>低价套餐</span></div>
-        <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.5</span><span class="den">/ 5.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>22ms</b><span>平均延迟</span></div>
-          <div class="metric"><b>600+</b><span>晚高峰 Mbps</span></div>
-          <div class="metric"><b>99.4%</b><span>30 日可用率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥16<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-7">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- 8 -->
-      <article class="pick reveal" id="card-8" data-tag="heavy lite">
-        <div class="pick-top">
-          <div class="pick-id">
-            <span class="pick-icon pi-8">⚡</span>
-            <div><h3>示例极云</h3><div class="sub">专线 · 全适配 · AI 原生</div></div>
-          </div>
-          <span class="badge">推荐 #8</span>
-        </div>
-        <div class="status">正常运行</div>
-        <div class="tags"><span>专线</span><span>4K 视频</span><span>AI 全适配</span></div>
-        <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.6</span><span class="den">/ 5.0</span></div>
-        <div class="metrics">
-          <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-          <div class="metric"><b>420+</b><span>晚高峰 Mbps</span></div>
-          <div class="metric"><b>98%</b><span>30 日可用率</span></div>
-        </div>
-        <div class="pick-foot">
-          <div class="price">¥15<small>/月起</small></div>
-          <div class="pick-actions">
-            <a class="btn btn-detail" href="#card-8">详情</a>
-            <span class="btn btn-buy">立即入手 →</span>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ===== 最新内容 ===== -->
-<section id="blog">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>📝 最新内容</h2>
-      <p>使用技巧、行业观察与科普百科，持续更新。</p>
-    </div>
-    <div class="blog-cols">
-      <div class="blog-box">
-        <h3>🔍 市场观察</h3>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">协议对比</span><time>12月6日</time></div>
-          <h4><a href="#blog">主流协议怎么选：速度、稳定性与抗干扰能力对比</a></h4>
-          <p>深度对比常见协议的差异，帮你根据使用场景选对方案。</p>
+    <!-- 公告 -->
+    <section id="news">
+      <div class="sec-head reveal">
+        <h2>🔔 最新公告</h2>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="meta"><span class="tag n-new">NEW</span><time>12月3日</time></div>
+          <h3><a href="#picks">【12月新增】示例品牌 A 评测：套餐设计灵活，日常使用省心</a></h3>
+          <p>2026 年新上榜产品，线路与套餐结构清晰。示例价 ¥29/月起，优惠码 <span class="code">demo10</span> 立减 ¥10。</p>
         </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">风险分析</span><time>12月6日</time></div>
-          <h4><a href="#blog">服务为什么会停运？行业倒闭原因深度剖析</a></h4>
-          <p>从运营成本到合规风险，梳理服务频繁停运背后的真实原因。</p>
+        <article class="news-card">
+          <div class="meta"><span class="tag n-hot">HOT</span><time>12月2日</time></div>
+          <h3><a href="#blog">【12月整理】兼容主流客户端的优质产品清单（附对比与指南）</a></h3>
+          <p>附对比表格、导入教程与选购指南，覆盖各价位段，新手可按预算对号入座。</p>
         </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">计费模式</span><time>12月6日</time></div>
-          <h4><a href="#blog">按量付费 vs 包月套餐：计费模式选择指南</a></h4>
-          <p>根据使用场景选对计费方式，轻松省下一半钱。</p>
-        </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">测速方法</span><time>12月6日</time></div>
-          <h4><a href="#blog">如何准确测试速度：常用测速工具与方法推荐</a></h4>
-          <p>结合 SpeedTest、Fast.com 与视频实测，避免被假速度忽悠。</p>
+        <article class="news-card">
+          <div class="meta"><span class="tag n-update">UPDATE</span><time>11月30日</time></div>
+          <h3><a href="#picks">【11月复核】示例品牌 B：专线线路，多平台内容适配良好</a></h3>
+          <p>采用专线与中转优化，晚高峰实测表现稳定。示例价 ¥15/月起，不限设备数。</p>
         </article>
       </div>
-      <div class="blog-box">
-        <h3>📚 使用指南与技术科普</h3>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">套餐解读</span><time>11月5日</time></div>
-          <h4><a href="#blog">流量倍率怎么看？订阅套餐避坑指南</a></h4>
-          <p>看懂倍率扣费、结转规则与实际使用成本，避免只看标称流量。</p>
+    </section>
+
+    <!-- 榜单 -->
+    <section id="picks">
+      <div class="sec-head reveal">
+        <h2>2026 年精选推荐</h2>
+        <p>经过持续追踪，以下产品在稳定性、速度与性价比方面综合表现最佳（示例数据）。</p>
+      </div>
+
+      <div class="notice">
+        <h3>⚠️ 购买前必看：防风险三原则</h3>
+        <ol>
+          <li>坚持<strong>月付</strong>，不一次性囤积长期套餐；</li>
+          <li>准备<strong>至少 2 家</strong>备用方案，避免单点故障；</li>
+          <li>单次充值不超过 <strong>¥100</strong>，降低突发风险。</li>
+        </ol>
+      </div>
+
+      <div class="meta-row">
+        <span>🔄 <b>公平轮换</b>：排名每天 0 点更新 · 下次更新：2026-12-07</span>
+        <span>🔒 <b>独立声明</b>：排序基于长期跟踪记录，不接受付费改分。</span>
+      </div>
+
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-filter="all">全部</button>
+        <button class="tab" data-filter="line">专线线路</button>
+        <button class="tab" data-filter="value">高性价比</button>
+        <button class="tab" data-filter="heavy">大流量</button>
+        <button class="tab" data-filter="lite">新手友好</button>
+      </div>
+
+      <div class="picks">
+        <article class="pick reveal" id="card-1" data-tag="line">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-1">🌍</span>
+              <div><h3>示例寰宇</h3><div class="sub">IPLC 专线 · 不限时套餐</div></div>
+            </div>
+            <span class="badge gold">编辑推荐 #1</span>
+          </div>
+          <div class="status">新测评</div>
+          <div class="tags"><span>IPLC 专线</span><span>不限时流量</span><span>三网优化</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.8</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>12ms</b><span>参考延迟</span></div>
+            <div class="metric"><b>780+</b><span>实测 Mbps</span></div>
+            <div class="metric"><b>三网优化</b><span>线路特征</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥28<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-1">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
         </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">节点选择</span><time>11月5日</time></div>
-          <h4><a href="#blog">节点怎么选？地区、协议与使用场景完整指南</a></h4>
-          <p>按网页浏览、视频、AI 和游戏场景选择节点，不盲目追求数量。</p>
+
+        <article class="pick reveal" id="card-2" data-tag="value">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-2">☁️</span>
+              <div><h3>示例九云</h3><div class="sub">海外中转 · 主流协议 · 超低价</div></div>
+            </div>
+            <span class="badge">推荐 #2</span>
+          </div>
+          <div class="status">正常运行</div>
+          <div class="tags"><span>海外中转</span><span>AI 适配</span><span>超低价</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.7</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
+            <div class="metric"><b>280+</b><span>晚高峰 Mbps</span></div>
+            <div class="metric"><b>待观察</b><span>长期稳定性</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥6<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-2">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
         </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">故障排查</span><time>11月5日</time></div>
-          <h4><a href="#faq">连不上怎么办？订阅失效排查清单</a></h4>
-          <p>从订阅链接、客户端、系统配置到线路，按顺序定位连接问题。</p>
+
+        <article class="pick reveal" id="card-3" data-tag="line">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-3">🗺️</span>
+              <div><h3>示例云图</h3><div class="sub">专线接入 · 1 倍率无陷阱</div></div>
+            </div>
+            <span class="badge">推荐 #3</span>
+          </div>
+          <div class="status">强烈推荐</div>
+          <div class="tags"><span>专线接入</span><span>倍率透明</span><span>优惠码 demo88</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.2</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>低延迟</b><span>专线接入</span></div>
+            <div class="metric"><b>稳定</b><span>24H 保证</span></div>
+            <div class="metric"><b>1x</b><span>节点倍率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥20<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-3">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
         </article>
-        <article class="blog-item">
-          <div class="b-meta"><span class="b-tag">客户端对比</span><time>10月10日</time></div>
-          <h4><a href="#blog">主流客户端横评：功能、协议支持与上手难度对比</a></h4>
-          <p>全平台主流客户端功能、协议支持与上手难度完整对比。</p>
+
+        <article class="pick reveal" id="card-4" data-tag="value lite">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-4">🦅</span>
+              <div><h3>示例鲲鹏</h3><div class="sub">1 元套餐 · 全站极速 1 倍率</div></div>
+            </div>
+            <span class="badge">推荐 #4</span>
+          </div>
+          <div class="status">性价比 #1</div>
+          <div class="tags"><span>1 元试用</span><span>AI 适配</span><span>1.0 倍率</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.1</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>1 元</b><span>试用套餐</span></div>
+            <div class="metric"><b>99GB</b><span>12 元/月</span></div>
+            <div class="metric"><b>1.0x</b><span>全站倍率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥1<small>起/月</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-4">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick reveal" id="card-5" data-tag="line">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-5">⚡</span>
+              <div><h3>示例云帆</h3><div class="sub">专线 · 套餐灵活 · 年付实惠</div></div>
+            </div>
+            <span class="badge">推荐 #5</span>
+          </div>
+          <div class="status">正常运行</div>
+          <div class="tags"><span>专线</span><span>节点丰富</span><span>年付实惠</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.0</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>35ms</b><span>平均延迟</span></div>
+            <div class="metric"><b>700+</b><span>晚高峰 Mbps</span></div>
+            <div class="metric"><b>99.2%</b><span>30 日可用率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥16<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-5">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick reveal" id="card-6" data-tag="line">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-6">⚡</span>
+              <div><h3>示例极速</h3><div class="sub">三网精品 · 主流协议</div></div>
+            </div>
+            <span class="badge">推荐 #6</span>
+          </div>
+          <div class="status">正常运行</div>
+          <div class="tags"><span>精品线路</span><span>原生 IP</span><span>28+ 地区</span></div>
+          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.9</span><span class="den">/ 10.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
+            <div class="metric"><b>900+</b><span>晚高峰 Mbps</span></div>
+            <div class="metric"><b>99.5%</b><span>30 日可用率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥30<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-6">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick reveal" id="card-7" data-tag="heavy">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-7">☁️</span>
+              <div><h3>示例筋斗</h3><div class="sub">专线 · 三网优化 · 原生 IP</div></div>
+            </div>
+            <span class="badge">性价比 #2</span>
+          </div>
+          <div class="status">资料收录</div>
+          <div class="tags"><span>专线</span><span>多端适配</span><span>低价套餐</span></div>
+          <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.5</span><span class="den">/ 5.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>22ms</b><span>平均延迟</span></div>
+            <div class="metric"><b>600+</b><span>晚高峰 Mbps</span></div>
+            <div class="metric"><b>99.4%</b><span>30 日可用率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥16<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-7">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pick reveal" id="card-8" data-tag="heavy lite">
+          <div class="pick-top">
+            <div class="pick-id">
+              <span class="pick-icon pi-8">⚡</span>
+              <div><h3>示例极云</h3><div class="sub">专线 · 全适配 · AI 原生</div></div>
+            </div>
+            <span class="badge">推荐 #8</span>
+          </div>
+          <div class="status">正常运行</div>
+          <div class="tags"><span>专线</span><span>4K 视频</span><span>AI 全适配</span></div>
+          <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.6</span><span class="den">/ 5.0</span></div>
+          <div class="metrics">
+            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
+            <div class="metric"><b>420+</b><span>晚高峰 Mbps</span></div>
+            <div class="metric"><b>98%</b><span>30 日可用率</span></div>
+          </div>
+          <div class="pick-foot">
+            <div class="price">¥15<small>/月起</small></div>
+            <div class="pick-actions">
+              <a class="btn btn-detail" href="#card-8">详情</a>
+              <span class="btn btn-buy">立即入手 →</span>
+            </div>
+          </div>
         </article>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- ===== 横向对比 ===== -->
-<section id="compare">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>横向对比</h2>
-      <p>多维度数据一览，快速对照自己的预算和使用强度。</p>
-    </div>
-    <div class="table-wrap reveal">
-      <table>
-        <thead>
-          <tr><th>品牌</th><th>月付起</th><th>入门流量</th><th>稳定性</th><th>速度</th><th>价格</th><th>售后</th><th>综合评级</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>🌍 示例寰宇</td><td>¥28</td><td>120GB</td><td><span class="ok">9.6</span></td><td>9.5</td><td>8.8</td><td>9.3</td><td class="grade">A</td></tr>
-          <tr><td>☁️ 示例九云</td><td>¥6</td><td>60GB</td><td>9.0</td><td>8.9</td><td><span class="ok">9.6</span></td><td>8.8</td><td class="grade">A-</td></tr>
-          <tr><td>🗺️ 示例云图</td><td>¥20</td><td>150GB</td><td>8.8</td><td>9.0</td><td>8.6</td><td>8.9</td><td class="grade">B+</td></tr>
-          <tr><td>🦅 示例鲲鹏</td><td>¥1 起</td><td>99GB</td><td>8.9</td><td>8.8</td><td>9.4</td><td>8.7</td><td class="grade">A-</td></tr>
-          <tr><td>⚡ 示例云帆</td><td>¥16</td><td>120GB</td><td>9.2</td><td>9.1</td><td>8.6</td><td>9.0</td><td class="grade">A</td></tr>
-          <tr><td>⚡ 示例极速</td><td>¥30</td><td>130GB</td><td>9.0</td><td><span class="ok">9.3</span></td><td>8.2</td><td>8.9</td><td class="grade">B+</td></tr>
-          <tr><td>☁️ 示例筋斗</td><td>¥16</td><td>120GB</td><td>8.8</td><td>8.7</td><td>8.8</td><td>8.6</td><td class="grade">B</td></tr>
-          <tr><td>⚡ 示例极云</td><td>¥15</td><td>60GB</td><td>8.5</td><td>8.4</td><td>9.0</td><td>8.5</td><td class="grade">B</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
+    <!-- 文章 -->
+    <section id="blog">
+      <div class="sec-head reveal">
+        <h2>📝 最新内容</h2>
+        <p>使用技巧、行业观察与科普百科，持续更新。</p>
+      </div>
+      <div class="blog-cols">
+        <div class="blog-box">
+          <h2>🔍 市场观察</h2>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">协议对比</span><time>12月6日</time></div>
+            <h3><a href="#blog">主流协议怎么选：速度、稳定性与抗干扰能力对比</a></h3>
+            <p>深度对比常见协议的差异，帮你根据使用场景选对方案。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">风险分析</span><time>12月6日</time></div>
+            <h3><a href="#blog">服务为什么会停运？行业倒闭原因深度剖析</a></h3>
+            <p>从运营成本到合规风险，梳理服务频繁停运背后的真实原因。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">计费模式</span><time>12月6日</time></div>
+            <h3><a href="#blog">按量付费 vs 包月套餐：计费模式选择指南</a></h3>
+            <p>根据使用场景选对计费方式，轻松省下一半钱。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">测速方法</span><time>12月6日</time></div>
+            <h3><a href="#blog">如何准确测试速度：常用测速工具与方法推荐</a></h3>
+            <p>结合 SpeedTest、Fast.com 与视频实测，避免被假速度忽悠。</p>
+          </article>
+        </div>
+        <div class="blog-box">
+          <h2>📚 使用指南与技术科普</h2>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">套餐解读</span><time>11月5日</time></div>
+            <h3><a href="#blog">流量倍率怎么看？订阅套餐避坑指南</a></h3>
+            <p>看懂倍率扣费、结转规则与实际使用成本，避免只看标称流量。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">节点选择</span><time>11月5日</time></div>
+            <h3><a href="#blog">节点怎么选？地区、协议与使用场景完整指南</a></h3>
+            <p>按网页浏览、视频、AI 和游戏场景选择节点，不盲目追求数量。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">故障排查</span><time>11月5日</time></div>
+            <h3><a href="#faq">连不上怎么办？订阅失效排查清单</a></h3>
+            <p>从订阅链接、客户端、系统配置到线路，按顺序定位连接问题。</p>
+          </article>
+          <article class="blog-item">
+            <div class="b-meta"><span class="b-tag">客户端对比</span><time>10月10日</time></div>
+            <h3><a href="#blog">主流客户端横评：功能、协议支持与上手难度对比</a></h3>
+            <p>全平台主流客户端功能、协议支持与上手难度完整对比。</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<!-- ===== 场景入口 ===== -->
-<section id="scenes">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>按场景找产品</h2>
-      <p>不同需求，不同最优解，按使用场景直接进入对应分类。</p>
-    </div>
-    <div class="scene-grid">
-      <a class="scene-card" href="#picks"><div class="emo">🤖</div><h3>AI 工具适配</h3><p>原生 IP · 稳定访问 Plus</p></a>
-      <a class="scene-card" href="#picks"><div class="emo">🎬</div><h3>视频平台适配</h3><p>4K 流媒体 · 原生解锁</p></a>
-      <a class="scene-card" href="#picks"><div class="emo">📱</div><h3>跨境运营场景</h3><p>家宽原生 IP · 多账号稳定</p></a>
-      <a class="scene-card" href="#picks"><div class="emo">💰</div><h3>1 元试用</h3><p>超低价 · 实测避坑</p></a>
-      <a class="scene-card" href="#picks"><div class="emo">💰</div><h3>便宜优选</h3><p>¥20 内 · 性价比对比</p></a>
-      <a class="scene-card" href="#compare"><div class="emo">⚖️</div><h3>横向对比表</h3><p>8 家产品全维度对比</p></a>
-    </div>
-  </div>
-</section>
+    <!-- 对比表 -->
+    <section id="compare">
+      <div class="sec-head reveal">
+        <h2>横向对比</h2>
+        <p>多维度数据一览，快速对照自己的预算和使用强度。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th>品牌</th><th>月付起</th><th>入门流量</th><th>稳定性</th><th>速度</th><th>价格</th><th>售后</th><th>综合评级</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>🌍 示例寰宇</td><td>¥28</td><td>120GB</td><td><span class="ok">9.6</span></td><td>9.5</td><td>8.8</td><td>9.3</td><td class="grade">A</td></tr>
+            <tr><td>☁️ 示例九云</td><td>¥6</td><td>60GB</td><td>9.0</td><td>8.9</td><td><span class="ok">9.6</span></td><td>8.8</td><td class="grade">A-</td></tr>
+            <tr><td>🗺️ 示例云图</td><td>¥20</td><td>150GB</td><td>8.8</td><td>9.0</td><td>8.6</td><td>8.9</td><td class="grade">B+</td></tr>
+            <tr><td>🦅 示例鲲鹏</td><td>¥1 起</td><td>99GB</td><td>8.9</td><td>8.8</td><td>9.4</td><td>8.7</td><td class="grade">A-</td></tr>
+            <tr><td>⚡ 示例云帆</td><td>¥16</td><td>120GB</td><td>9.2</td><td>9.1</td><td>8.6</td><td>9.0</td><td class="grade">A</td></tr>
+            <tr><td>⚡ 示例极速</td><td>¥30</td><td>130GB</td><td>9.0</td><td><span class="ok">9.3</span></td><td>8.2</td><td>8.9</td><td class="grade">B+</td></tr>
+            <tr><td>☁️ 示例筋斗</td><td>¥16</td><td>120GB</td><td>8.8</td><td>8.7</td><td>8.8</td><td>8.6</td><td class="grade">B</td></tr>
+            <tr><td>⚡ 示例极云</td><td>¥15</td><td>60GB</td><td>8.5</td><td>8.4</td><td>9.0</td><td>8.5</td><td class="grade">B</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-<!-- ===== 新手必看 ===== -->
-<section id="guide">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>新手必看</h2>
-      <p>购买之前，你必须知道的四件事。</p>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><div class="emo">📅</div><h3>坚持月付</h3><p>行业风险较高，月付虽单价稍贵，但可将单次损失控制在最低，切勿一次性充值长期大套餐。</p></div>
-      <div class="step reveal"><div class="emo">🔄</div><h3>备用方案必备</h3><p>不要只用一家，准备 2-3 家不同价位方案，主力 + 备用搭配，避免单点故障完全断网。</p></div>
-      <div class="step reveal"><div class="emo">🌙</div><h3>晚高峰才是真相</h3><p>测速尽量选晚上 8-11 点高峰时段，白天任何服务都快，高峰表现才真实反映线路质量。</p></div>
-      <div class="step reveal"><div class="emo">🔒</div><h3>注册保护隐私</h3><p>注册与支付注意个人信息保护，选择正规方式，避免泄露敏感信息。</p></div>
-    </div>
-  </div>
-</section>
+    <!-- 场景 -->
+    <section id="scenes">
+      <div class="sec-head reveal">
+        <h2>按场景找产品</h2>
+        <p>不同需求，不同最优解，按使用场景直接进入对应分类。</p>
+      </div>
+      <div class="scene-grid">
+        <a class="scene-card" href="#picks"><div class="emo">🤖</div><h3>AI 工具适配</h3><p>原生 IP · 稳定访问 Plus</p></a>
+        <a class="scene-card" href="#picks"><div class="emo">🎬</div><h3>视频平台适配</h3><p>4K 流媒体 · 原生解锁</p></a>
+        <a class="scene-card" href="#picks"><div class="emo">📱</div><h3>跨境运营场景</h3><p>家宽原生 IP · 多账号稳定</p></a>
+        <a class="scene-card" href="#picks"><div class="emo">💰</div><h3>1 元试用</h3><p>超低价 · 实测避坑</p></a>
+        <a class="scene-card" href="#picks"><div class="emo">💰</div><h3>便宜优选</h3><p>¥20 内 · 性价比对比</p></a>
+        <a class="scene-card" href="#compare"><div class="emo">⚖️</div><h3>横向对比表</h3><p>8 家产品全维度对比</p></a>
+      </div>
+    </section>
 
-<!-- ===== 主编精选 ===== -->
-<section id="featured">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>⚡ 主编精选</h2>
-      <p>不知道选哪家？三种需求，三个答案（示例数据）。</p>
-    </div>
-    <div class="pick2-grid">
-      <article class="pick2 reveal">
-        <div class="medal">🥇</div>
-        <h3>示例云帆</h3>
-        <div class="sub">综合最强推荐 · 节点丰富 · 套餐灵活</div>
-        <ul><li>晚高峰表现稳定</li><li>套餐档位选择多</li></ul>
-        <a class="btn btn-detail" href="#card-5">查看 →</a>
+    <!-- 指南 -->
+    <section id="guide">
+      <div class="sec-head reveal">
+        <h2>新手必看</h2>
+        <p>购买之前，你必须知道的四件事。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="emo">📅</div><h3>坚持月付</h3><p>行业风险较高，月付虽单价稍贵，但可将单次损失控制在最低，切勿一次性充值长期大套餐。</p></div>
+        <div class="step reveal"><div class="emo">🔄</div><h3>备用方案必备</h3><p>不要只用一家，准备 2-3 家不同价位方案，主力 + 备用搭配，避免单点故障完全断网。</p></div>
+        <div class="step reveal"><div class="emo">🌙</div><h3>晚高峰才是真相</h3><p>测速尽量选晚上 8-11 点高峰时段，白天任何服务都快，高峰表现才真实反映线路质量。</p></div>
+        <div class="step reveal"><div class="emo">🔒</div><h3>注册保护隐私</h3><p>注册与支付注意个人信息保护，选择正规方式，避免泄露敏感信息。</p></div>
+      </div>
+    </section>
+
+    <!-- 主编精选 -->
+    <section id="featured">
+      <div class="sec-head reveal">
+        <h2>⚡ 主编精选</h2>
+        <p>不知道选哪家？三种需求，三个答案（示例数据）。</p>
+      </div>
+      <div class="pick2-grid">
+        <article class="pick2 reveal">
+          <div class="medal">🥇</div>
+          <h3>示例云帆</h3>
+          <div class="sub">综合最强推荐 · 节点丰富 · 套餐灵活</div>
+          <ul><li>晚高峰表现稳定</li><li>套餐档位选择多</li></ul>
+          <a class="btn btn-detail" href="#card-5">查看 →</a>
+        </article>
+        <article class="pick2 reveal">
+          <div class="medal">🗺️</div>
+          <h3>示例云图</h3>
+          <div class="sub">专线接入 · 1 倍率无陷阱</div>
+          <ul><li>全节点统一倍率 · 透明计费</li><li>优惠码：<span class="code">demo88</span>（¥20 起）</li></ul>
+          <a class="btn btn-detail" href="#card-3">查看 →</a>
+        </article>
+        <article class="pick2 reveal">
+          <div class="medal">🦅</div>
+          <h3>示例鲲鹏</h3>
+          <div class="sub">大流量 · 性价比之王</div>
+          <ul><li>1 元试用门槛极低 · 12 元/月 99GB</li><li>优惠码：<span class="code">kp2026</span>（¥12 起）</li></ul>
+          <a class="btn btn-detail" href="#card-4">查看 →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="sec-head reveal" style="text-align:center">
+        <h2>常见问题</h2>
+        <p>选购前先看这几个问题，真实疑问直接回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">榜单是按什么排的？会不会收钱改排名？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>排序按稳定性 35%、速度 25%、价格 25%、售后 15% 加权得出。榜单基于长期跟踪记录，不接受付费改分；若含合作推广会在页面明确标注，且不影响评分客观性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">第一次用，应该选哪一家？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>求稳看综合首选，省钱看性价比，重度使用看大流量，已有主力再加个兜底备用。无论哪家，都建议先月付小额验证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">套餐流量不够用了怎么办？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>① 升级到更大档位，大套餐折算单价通常更低；② 购买加餐流量包；③ 同时保留两家，日常用性价比款，用量大时切换到流量更足的套餐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">新上线的品牌能直接买长期套餐吗？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>不建议。运营时间短、缺少长期记录的品牌，先买最短周期观察；明显低于成本的“终身套餐”“超低价长期套餐”风险较高，谨慎参与。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">评分多久更新一次？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>榜单每月复核一次，评分、价格与状态会随复核结果更新；页面顶部会标注最近一次更新日期。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 预警 -->
+    <section id="warn">
+      <div class="sec-head reveal">
+        <h2>⚠️ 风险预警</h2>
+        <p>以下品牌已出现异常或停运记录，请勿充值（示例演示）。</p>
+      </div>
+      <div class="warn-grid">
+        <div class="warn-card"><time>12月3日</time><h3>【已停运】示例观澜云</h3><p>开业当天即停运，主动退款后端失联，新站建议观察长期表现，切勿囤年付。</p></div>
+        <div class="warn-card"><time>5月8日</time><h3>【已停运】示例 XX 加速器</h3><p>官网无法访问，交流群已解散，请勿充值。</p></div>
+        <div class="warn-card"><time>5月6日</time><h3>【风险提示】某低价品牌</h3><p>近期多次宕机，用户反馈客服失联，谨慎购买。</p></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 右侧栏：国际速览 ===== -->
+  <aside class="side" aria-label="国际速览">
+    <div class="panel">
+      <h2><span class="dot"></span>🌍 国际速览</h2>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">国际</span><time>12月6日</time></div>
+        <h3><a href="#blog">海外科技新品发布会看点汇总：值得关注的几类趋势（示例）</a></h3>
+        <p>梳理发布会上与日常使用相关的功能、价格与体验变化。</p>
       </article>
-      <article class="pick2 reveal">
-        <div class="medal">🗺️</div>
-        <h3>示例云图</h3>
-        <div class="sub">专线接入 · 1 倍率无陷阱</div>
-        <ul><li>全节点统一倍率 · 透明计费</li><li>优惠码：<span class="code">demo88</span>（¥20 起）</li></ul>
-        <a class="btn btn-detail" href="#card-3">查看 →</a>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">国际</span><time>12月5日</time></div>
+        <h3><a href="#blog">多国出行与消费趋势观察：哪些品类热度在上升（示例）</a></h3>
+        <p>结合公开榜单与消费数据，整理近期升温的方向。</p>
       </article>
-      <article class="pick2 reveal">
-        <div class="medal">🦅</div>
-        <h3>示例鲲鹏</h3>
-        <div class="sub">大流量 · 性价比之王</div>
-        <ul><li>1 元试用门槛极低 · 12 元/月 99GB</li><li>优惠码：<span class="code">kp2026</span>（¥12 起）</li></ul>
-        <a class="btn btn-detail" href="#card-4">查看 →</a>
+      <article class="side-item">
+        <div class="meta"><span class="s-tag">国际</span><time>12月4日</time></div>
+        <h3><a href="#blog">海外流媒体年度热度榜出炉，这些内容讨论度最高（示例）</a></h3>
+        <p>按地区与类型整理榜单，附观众口碑对比。</p>
       </article>
     </div>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section id="faq">
-  <div class="container">
-    <div class="sec-head reveal" style="text-align:center">
-      <h2>常见问题</h2>
-      <p>选购前先看这几个问题，真实疑问直接回答。</p>
+    <div class="panel">
+      <h2><span class="dot"></span>🕒 最近更新</h2>
+      <ul class="timeline">
+        <li><time>2026-12-07</time>榜单复核：8 家示例产品评分与状态更新</li>
+        <li><time>2026-12-06</time>新增《协议怎么选》科普文章</li>
+        <li><time>2026-12-05</time>对比表补充售后维度与评级</li>
+        <li><time>2026-12-03</time>新手上线路线四原则上线</li>
+      </ul>
     </div>
-    <div class="faq-list">
-      <div class="faq-item">
-        <button class="faq-q">榜单是按什么排的？会不会收钱改排名？<span class="arrow">▼</span></button>
-        <div class="faq-a"><p>排序按稳定性 35%、速度 25%、价格 25%、售后 15% 加权得出。榜单基于长期跟踪记录，不接受付费改分；若含合作推广会在页面明确标注，且不影响评分客观性。</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">第一次用，应该选哪一家？<span class="arrow">▼</span></button>
-        <div class="faq-a"><p>求稳看综合首选，省钱看性价比，重度使用看大流量，已有主力再加个兜底备用。无论哪家，都建议先月付小额验证。</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">套餐流量不够用了怎么办？<span class="arrow">▼</span></button>
-        <div class="faq-a"><p>① 升级到更大档位，大套餐折算单价通常更低；② 购买加餐流量包；③ 同时保留两家，日常用性价比款，用量大时切换到流量更足的套餐。</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">新上线的品牌能直接买长期套餐吗？<span class="arrow">▼</span></button>
-        <div class="faq-a"><p>不建议。运营时间短、缺少长期记录的品牌，先买最短周期观察；明显低于成本的“终身套餐”“超低价长期套餐”风险较高，谨慎参与。</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">评分多久更新一次？<span class="arrow">▼</span></button>
-        <div class="faq-a"><p>榜单每月复核一次，评分、价格与状态会随复核结果更新；页面顶部会标注最近一次更新日期。</p></div>
-      </div>
+    <div class="panel">
+      <h2><span class="dot"></span>💡 更新节奏</h2>
+      <p style="font-size:13px;color:var(--ink2)">左右两栏的话题与新闻可定期替换：每次更新加一条带日期的条目，搜索引擎会持续抓取新内容。</p>
     </div>
-  </div>
-</section>
-
-<!-- ===== 风险预警 ===== -->
-<section id="warn">
-  <div class="container">
-    <div class="sec-head reveal">
-      <h2>⚠️ 风险预警</h2>
-      <p>以下品牌已出现异常或停运记录，请勿充值（示例演示）。</p>
-    </div>
-    <div class="warn-grid">
-      <div class="warn-card"><time>12月3日</time><h3>【已停运】示例观澜云</h3><p>开业当天即停运，主动退款后端失联，新站建议观察长期表现，切勿囤年付。</p></div>
-      <div class="warn-card"><time>5月8日</time><h3>【已停运】示例 XX 加速器</h3><p>官网无法访问，交流群已解散，请勿充值。</p></div>
-      <div class="warn-card"><time>5月6日</time><h3>【风险提示】某低价品牌</h3><p>近期多次宕机，用户反馈客服失联，谨慎购买。</p></div>
-    </div>
-  </div>
-</section>
+  </aside>
+</div>
 
 <!-- ===== 页脚 ===== -->
 <footer>
