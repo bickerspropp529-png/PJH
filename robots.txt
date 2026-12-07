@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bickerspropp529-png.github.io/PJH/sitemap.xml
