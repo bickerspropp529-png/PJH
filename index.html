@@ -3,905 +3,202 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>阿豪评测 · 2026 精选推荐与真实测评</title>
-<meta name="description" content="阿豪评测：按稳定性、速度、价格、售后四维评分的精选榜单与选购指南，附横向对比、使用教程与常见问题排查（演示模板，数据为示例）。">
-<meta name="keywords" content="评测榜单, 选购指南, 横向对比, 使用教程, 科普百科, 阿豪评测">
+<title>阿豪评测 · 2026 软件服务精选评测</title>
+<meta name="description" content="按功能、易用、稳定与支持维度整理的软件服务示例榜单、对比表与选型指南，演示模板，数据为占位。">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="阿豪评测 · 2026 精选推荐与真实测评">
-<meta property="og:description" content="四维评分精选榜单，附对比表、使用教程与常见问题排查。">
+<meta property="og:title" content="阿豪评测 · 2026 软件服务精选评测">
+<meta property="og:description" content="通用软件服务评测演示，附对比表、教程与问题排查。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.jiajichang.co/">
 <link rel="canonical" href="https://www.jiajichang.co/">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "阿豪评测",
-  "description": "四维评分精选榜单与选购指南",
-  "inLanguage": "zh-CN"
-}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"阿豪评测","description":"通用软件服务示例评测与选型指南","inLanguage":"zh-CN"}</script>
 <style>
-:root{
-  --bg:#fff7f1; --bg2:#ffeedd; --card:#ffffff; --line:#ffe3d1;
-  --ink:#2a170c; --ink2:#6b4a37; --muted:#a08272;
-  --orange:#f97316; --orange-d:#ea580c; --amber:#f59e0b; --soft:#fff0e4;
-  --grad:linear-gradient(135deg,#fb923c,#f97316);
-  --green:#16a34a; --red:#dc2626;
-  --radius:18px; --shadow:0 10px 28px rgba(249,115,22,.10);
-}
+:root{--bg:#fff7f1;--card:#fff;--line:#ffe3d1;--ink:#2a170c;--ink2:#6b4a37;--muted:#a08272;--orange:#f97316;--orange-d:#ea580c;--soft:#fff0e4;--grad:linear-gradient(135deg,#fb923c,#f97316);--shadow:0 10px 28px rgba(249,115,22,.10)}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:
-  radial-gradient(520px 380px at 8% -6%,rgba(251,146,60,.18),transparent 70%),
-  radial-gradient(560px 420px at 96% 12%,rgba(245,158,11,.16),transparent 70%),
-  radial-gradient(480px 360px at 50% 108%,rgba(249,115,22,.12),transparent 70%)}
-a{color:inherit;text-decoration:none}
-.container{max-width:1280px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:700;border-radius:11px;padding:10px 18px;font-size:14px;cursor:pointer;border:0;transition:.2s;font-family:inherit}
-.btn-buy{background:var(--grad);color:#fff;box-shadow:0 6px 16px rgba(249,115,22,.32)}
-.btn-detail{background:var(--soft);color:var(--orange-d);border:1px solid var(--line)}
-.btn-detail:hover{border-color:var(--orange)}
-.btn-ghost{background:#fff;color:var(--ink2);border:1px solid var(--line)}
-.btn-ghost:hover{border-color:var(--orange)}
-.tag{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px}
-
-/* ===== 导航 ===== */
-header.nav{position:sticky;top:0;z-index:50;background:rgba(255,247,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px}
+body{font-family:"Noto Sans SC",-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:1000px;margin:0 auto;padding:26px 20px 60px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;text-decoration:none;color:var(--ink)}
 .logo-mark{width:34px;height:34px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:16px}
-.nav-links{display:flex;align-items:center;gap:4px;font-size:14px;color:var(--ink2)}
-.nav-links>a{padding:8px 14px;border-radius:8px}
-.nav-links>a:hover{color:var(--orange-d)}
-.nav-static{color:var(--muted)!important;cursor:default}
-.nav-dropdown{position:relative}
-.nav-dropdown:hover .nav-dropdown-menu{display:block}
-.nav-dropdown-menu{display:none;position:absolute;top:100%;left:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;min-width:210px;flex-direction:column;gap:2px}
-.nav-dropdown-menu a{padding:9px 12px;border-radius:9px;font-size:13px}
-.nav-dropdown-menu a:hover{background:var(--soft)}
-.nav-cta{background:var(--grad)!important;color:#fff!important;padding:8px 16px!important;border-radius:999px!important}
-.nav-toggle{display:none;background:none;border:0;font-size:22px;cursor:pointer;color:var(--ink)}
-.mobile-menu{display:none;position:fixed;top:64px;left:0;right:0;bottom:0;background:var(--bg);z-index:49;padding:24px;flex-direction:column;gap:8px}
-.mobile-menu.open{display:flex}
-.mobile-menu a{padding:10px 12px;border-radius:10px}
-
-/* ===== Hero ===== */
-.hero{position:relative;overflow:hidden;padding:54px 0 34px}
-.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:700;padding:7px 16px;border-radius:999px;margin-bottom:20px}
-.hero h1{font-size:clamp(28px,4.4vw,42px);font-weight:900;line-height:1.3;margin-bottom:16px}
-.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-sub{color:var(--ink2);font-size:16px;max-width:620px;margin-bottom:14px}
-.hero-note{color:var(--muted);font-size:13px;margin-bottom:26px}
-.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:32px}
-.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:820px}
-.hstat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;box-shadow:var(--shadow)}
-.hstat b{display:block;font-size:26px;font-weight:900;color:var(--orange-d)}
-.hstat span{font-size:13px;color:var(--muted)}
-
-/* ===== 三栏 ===== */
-.layout{display:grid;grid-template-columns:280px 1fr 280px;gap:24px;align-items:start;padding-bottom:20px}
-.side{display:flex;flex-direction:column;gap:20px;position:sticky;top:84px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
-.panel h2{font-size:15px;font-weight:900;margin-bottom:14px;display:flex;align-items:center;gap:8px}
-.panel h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--orange)}
-.side-item{padding:13px 0;border-top:1px dashed var(--line)}
-.side-item:first-of-type{border-top:0;padding-top:2px}
-.side-item .meta{display:flex;align-items:center;gap:8px;margin-bottom:5px}
-.side-item .s-tag{font-size:11px;font-weight:700;color:var(--orange-d);background:var(--soft);padding:2px 9px;border-radius:7px}
-.side-item time{font-size:11px;color:var(--muted)}
-.side-item h3{font-size:14px;font-weight:700;line-height:1.5;margin-bottom:4px}
-.side-item h3 a:hover{color:var(--orange-d)}
-.side-item p{font-size:12px;color:var(--muted)}
-.rank-list{list-style:none}
-.rank-list li{display:flex;gap:10px;padding:9px 0;border-top:1px dashed var(--line);font-size:13px}
-.rank-list li:first-child{border-top:0}
-.rank-list .no{width:22px;height:22px;border-radius:8px;background:var(--soft);color:var(--orange-d);font-weight:800;display:grid;place-items:center;font-size:12px;flex:none}
-.timeline{list-style:none}
-.timeline li{padding:10px 0;border-top:1px dashed var(--line);font-size:13px;color:var(--ink2)}
-.timeline li:first-child{border-top:0}
-.timeline time{display:block;font-size:11px;color:var(--muted)}
-
-/* ===== 区块 ===== */
-section{padding:34px 0}
-.sec-head{margin-bottom:22px}
-.sec-head .kicker{font-size:12px;font-weight:700;color:var(--orange);letter-spacing:1px}
-.sec-head h2{font-size:clamp(22px,3vw,28px);font-weight:900;margin:6px 0 8px}
-.sec-head p{color:var(--muted);max-width:580px}
-
-/* ===== 公告 ===== */
-.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
-.news-card .meta{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.n-new{background:#dcfce7;color:var(--green)}
-.n-hot{background:#ffedd5;color:var(--orange-d)}
-.n-update{background:var(--soft);color:var(--orange-d)}
-.news-card time{font-size:12px;color:var(--muted)}
-.news-card h3{font-size:15px;margin-bottom:8px;line-height:1.5}
-.news-card h3 a:hover{color:var(--orange-d)}
-.news-card p{font-size:13px;color:var(--ink2)}
-.news-card .code{font-weight:700;color:var(--orange-d)}
-
-/* ===== 筛选 chips ===== */
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:9px 16px;font-size:13px;color:var(--ink2);transition:.2s}
-.chip:hover{border-color:var(--orange);color:var(--orange-d)}
-
-/* ===== 榜单卡片 ===== */
-.picks{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.pick{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s;box-shadow:var(--shadow)}
-.pick:hover{transform:translateY(-4px);border-color:#ffc9a3}
-.pick-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px}
-.pick-id{display:flex;gap:13px}
-.pick-icon{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:25px;flex:none;color:#fff}
-.pi-1{background:linear-gradient(135deg,#fb923c,#ea580c)}
-.pi-2{background:linear-gradient(135deg,#fbbf24,#f59e0b)}
-.pi-3{background:linear-gradient(135deg,#fdba74,#f97316)}
-.pi-4{background:linear-gradient(135deg,#f59e0b,#d97706)}
-.pi-5{background:linear-gradient(135deg,#fb7185,#f43f5e)}
-.pi-6{background:linear-gradient(135deg,#f97316,#c2410c)}
-.pi-7{background:linear-gradient(135deg,#34d399,#059669)}
-.pi-8{background:linear-gradient(135deg,#60a5fa,#2563eb)}
-.pick-id h3{font-size:18px;font-weight:900}
-.pick-id .sub{font-size:12px;color:var(--muted)}
-.badge{font-size:12px;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--orange-d);white-space:nowrap}
-.badge.gold{background:var(--grad);color:#fff}
-.status{font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px;color:var(--green);margin:2px 0 10px}
-.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
-.status.warn{color:var(--amber)}
+.back{display:inline-flex;gap:6px;align-items:center;background:var(--soft);color:var(--orange-d);font-weight:700;text-decoration:none;padding:10px 18px;border-radius:11px;border:1px solid var(--line);font-size:14px}
+.badge{display:inline-block;background:var(--soft);color:var(--orange-d);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(26px,3.4vw,34px);font-weight:900;margin-bottom:10px}
+.lead{color:var(--ink2);font-size:15px;max-width:680px;margin-bottom:26px}
+h2{font-size:19px;font-weight:900;margin:26px 0 10px}
+p{color:var(--ink2);font-size:14px;margin:8px 0}
+ul{padding-left:20px;color:var(--ink2);font-size:14px;margin:8px 0}
+li{margin:6px 0}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);text-decoration:none;color:inherit;display:block}
+.card .row{display:flex;gap:13px;align-items:center;margin-bottom:10px}
+.card .emo{width:46px;height:46px;border-radius:14px;background:var(--grad);display:grid;place-items:center;font-size:23px;color:#fff;flex:none}
+.card h3{font-size:17px;font-weight:900}
+.card .sub{font-size:12px;color:var(--muted)}
+.card p{font-size:13px;color:var(--ink2)}
+.go{margin-top:12px;font-size:13px;font-weight:700;color:var(--orange-d)}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
 .tags span{font-size:12px;background:var(--soft);color:var(--ink2);padding:4px 10px;border-radius:8px}
-.score-line{display:flex;align-items:center;gap:10px;margin:12px 0}
-.stars{color:var(--amber);letter-spacing:1px;font-size:14px}
-.score-line .score{font-weight:900;font-size:19px;color:var(--orange-d)}
-.score-line .den{color:var(--muted);font-size:13px;font-weight:400}
-.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-.metric{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
-.metric b{display:block;font-size:14px;font-weight:800;color:var(--orange-d)}
-.metric span{font-size:11px;color:var(--muted)}
-.pick-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
-.price{font-weight:900;font-size:19px;color:var(--ink)}
-.price small{color:var(--muted);font-weight:400;font-size:12px}
-.pick-actions{display:flex;gap:9px}
-
-/* ===== 提示 ===== */
-.notice{background:#fffbeb;border:1px solid #fde68a;border-left:4px solid var(--amber);border-radius:var(--radius);padding:22px 24px;margin-bottom:22px}
-.notice h3{font-size:16px;color:#b45309;margin-bottom:10px}
-.notice ol{padding-left:20px;color:var(--ink2);font-size:14px}
-.notice li{margin:6px 0}
-.meta-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:16px 0}
-
-/* ===== 文章 ===== */
-.blog-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.blog-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
-.blog-box h2{font-size:16px;margin-bottom:16px}
-.blog-item{padding:15px 0;border-top:1px solid var(--line)}
-.blog-item:first-of-type{border-top:0;padding-top:2px}
-.blog-item .b-meta{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.blog-item .b-tag{font-size:12px;font-weight:700;color:var(--orange-d);background:var(--soft);padding:2px 10px;border-radius:8px}
-.blog-item time{font-size:12px;color:var(--muted)}
-.blog-item h3{font-size:15px;margin-bottom:6px}
-.blog-item h3 a:hover{color:var(--orange-d)}
-.blog-item p{font-size:13px;color:var(--muted)}
-
-/* ===== 对比表 ===== */
-.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
-table{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
-th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
-th{background:var(--bg2);font-weight:700;font-size:13px;color:var(--ink2)}
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#ffeedd;font-weight:700;font-size:13px;color:var(--ink2)}
 tr:last-child td{border-bottom:0}
-td .ok{color:var(--green);font-weight:700}
-.grade{font-weight:800;color:var(--orange-d)}
-
-/* ===== 场景 ===== */
-.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.scene-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-align:center;transition:.2s;box-shadow:var(--shadow)}
-.scene-card:hover{border-color:var(--orange);transform:translateY(-3px)}
-.scene-card .emo{font-size:30px;margin-bottom:10px}
-.scene-card h3{font-size:16px;margin-bottom:6px}
-.scene-card p{font-size:13px;color:var(--muted)}
-
-/* ===== 指南 ===== */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
-.step .emo{font-size:26px;margin-bottom:12px}
-.step h3{font-size:16px;margin-bottom:8px}
-.step p{font-size:13px;color:var(--ink2)}
-
-/* ===== 主编精选 ===== */
-.pick2-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pick2{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
-.pick2 .medal{font-size:28px;margin-bottom:10px}
-.pick2 h3{font-size:19px;font-weight:900;margin-bottom:6px}
-.pick2 .sub{font-size:13px;color:var(--muted);margin-bottom:12px}
-.pick2 ul{list-style:none;margin-bottom:16px}
-.pick2 li{font-size:14px;color:var(--ink2);padding:4px 0}
-.pick2 li::before{content:"✓";color:var(--green);font-weight:700;margin-right:8px}
-.pick2 .code{font-weight:700;color:var(--orange-d)}
-
-/* ===== FAQ ===== */
-.faq-list{max-width:820px;margin:0 auto}
-.faq-item{background:var(--card);border:1px solid var(--line);border-radius:15px;margin-bottom:13px;overflow:hidden;box-shadow:var(--shadow)}
-.faq-q{width:100%;background:none;border:0;padding:19px 23px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px;font-weight:700;cursor:pointer;text-align:left;color:var(--ink);font-family:inherit}
-.faq-q .arrow{transition:.2s;color:var(--muted)}
-.faq-item.open .arrow{transform:rotate(180deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height:.3s ease}
-.faq-a p{padding:0 23px 19px;color:var(--ink2);font-size:14px}
-
-/* ===== 预警 ===== */
-.warn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.warn-card{background:#fef2f2;border:1px solid #fecaca;border-left:4px solid var(--red);border-radius:var(--radius);padding:22px}
-.warn-card time{font-size:12px;color:var(--muted)}
-.warn-card h3{font-size:15px;margin:8px 0;color:var(--red)}
-.warn-card p{font-size:13px;color:var(--ink2)}
-
-footer{border-top:1px solid var(--line);padding:34px 0 26px;margin-top:20px}
-.foot-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:13px}
-.foot-inner .disc{max-width:640px}
-.reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
-.reveal.in{opacity:1;transform:none}
-
-@media (max-width:1100px){
-  .layout{grid-template-columns:1fr}
-  .side{position:static;order:2}
-  .main-col{order:1}
-}
-@media (max-width:960px){
-  .news-grid,.scene-grid,.pick2-grid{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .blog-cols,.picks{grid-template-columns:1fr}
-  .hero-stats{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:640px){
-  .nav-links{display:none}
-  .nav-toggle{display:block}
-  .news-grid,.scene-grid,.pick2-grid,.steps{grid-template-columns:1fr}
-  section{padding:28px 0}
-}
+.score{font-weight:900;color:var(--orange-d)}
+.note{background:#fffbeb;border:1px solid #fde68a;border-left:4px solid #f59e0b;border-radius:16px;padding:18px 20px;margin-top:30px;font-size:13px;color:#92400e}
+.related{margin-top:34px}
+.related h2{font-size:16px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<!-- ===== 导航 ===== -->
-<header class="nav">
-  <div class="container nav-inner">
-    <a class="logo" href="/">
-      <span class="logo-mark">豪</span>
-      <span>阿豪评测</span>
-    </a>
-    <nav class="nav-links" id="navLinks" aria-label="主导航">
-      <a href="#recommend" class="active">机场推荐</a>
-      <div class="nav-dropdown">
-        <a href="reviews.html">机场评测</a>
-        <div class="nav-dropdown-menu">
-          <a href="reviews/review-yuntu.html">🗺️ 示例云图评测</a>
-          <a href="reviews/review-jiuyun.html">☁️ 示例九云评测</a>
-          <a href="reviews/review-shunyun.html">⚡ 示例云帆评测</a>
-          <a href="reviews/review-huanyuyun.html">🌏 示例寰宇评测</a>
-          <a href="reviews/review-baoyun.html">☁️ 示例宝云评测</a>
-        </div>
-      </div>
-      <a href="compare.html">机场对比</a>
-      <a href="tutorials.html">使用教程</a>
-      <a href="wiki.html">科普百科</a>
-      <a href="deals.html">优惠专区</a>
-      <span class="nav-static">关于我们</span>
-      <a href="https://github.com/bickerspropp529-png/PJH" target="_blank" rel="noopener noreferrer" style="padding:8px 12px;border-radius:8px;color:var(--ink2);font-size:14px;display:inline-flex;align-items:center;gap:6px">GitHub</a>
-      <span class="nav-static nav-cta">💬 TG频道</span>
+<header style="border-bottom:1px solid var(--line);background:rgba(255,247,241,.92)">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;height:64px">
+    <a class="logo" href="/"><span class="logo-mark">豪</span><span>阿豪评测</span></a>
+    <nav style="display:flex;gap:4px;font-size:14px">
+      <a class="back" href="rankings.html">排行榜</a>
+      <a class="back" href="reviews.html">软件评测</a>
+      <a class="back" href="compare.html">横向对比</a>
+      <a class="back" href="tutorials.html">教程百科</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
   </div>
 </header>
+<div class="wrap">
+  <section style="padding:34px 0">
+    <span class="badge">📊 通用软件服务评测演示 · 更新于 2026-12-09</span>
+    <h1>找到适合自己的<br><span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">软件服务</span></h1>
+    <p class="lead">按功能完整度、易用性、稳定性与售后支持四个维度整理示例评测、选型指南与对比表。本站为演示模板，品牌、评分与价格均为占位，不构成购买建议。</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="back" href="rankings.html">🏆 查看排行榜</a>
+      <a class="back" href="tutorials.html">📖 新手入门教程</a>
+      <a class="back" href="help-center.html">🛠 常见问题排查</a>
+    </div>
+  </section>
 
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#recommend">🏆 机场推荐</a>
-  <a href="reviews.html">📋 机场评测</a>
-  <a href="compare.html">⚖️ 机场对比</a>
-  <a href="tutorials.html">📖 使用教程</a>
-  <a href="wiki.html">🔬 科普百科</a>
-  <a href="deals.html">🎁 优惠专区</a>
-  <span class="nav-static">👋 关于我们</span>
-  <span class="nav-static">💬 加入 TG 频道</span>
+  <section>
+    <h2>🔥 精选示例评测</h2>
+    <div class="cards" style="margin-top:18px"><article class="card">
+  <div class="row"><span class="emo">🗂️</span><div><h3>示例办公套件</h3><div class="sub">文档 / 表格 / 演示</div></div></div>
+  <p>面向个人与小团队的综合办公套件，覆盖文档、表格、演示与基础协作。</p>
+  <div class="tags"><span>在线协作</span><span>多端同步</span><span>模板库</span></div>
+  <p>示例综合评分：<span class="score">8.6</span> / 10.0</p>
+  <a class="go" href="reviews/review-office.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">📝</span><div><h3>示例笔记工具</h3><div class="sub">笔记 / 知识管理</div></div></div>
+  <p>用于记录、整理与回顾日常想法、文章摘录和项目资料的知识管理工具。</p>
+  <div class="tags"><span>双链记录</span><span>标签分类</span><span>检索回顾</span></div>
+  <p>示例综合评分：<span class="score">8.4</span> / 10.0</p>
+  <a class="go" href="reviews/review-note.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">📋</span><div><h3>示例项目管理</h3><div class="sub">任务 / 协作看板</div></div></div>
+  <p>以看板、任务状态和负责人为核心的团队协作工具，适合跟进项目进度。</p>
+  <div class="tags"><span>看板视图</span><span>任务分配</span><span>进度跟踪</span></div>
+  <p>示例综合评分：<span class="score">8.2</span> / 10.0</p>
+  <a class="go" href="reviews/review-project.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">☁️</span><div><h3>示例云盘</h3><div class="sub">同步 / 备份</div></div></div>
+  <p>提供文件上传、多端同步与共享链接的云存储服务，可作为本地文件的备份补充。</p>
+  <div class="tags"><span>文件同步</span><span>共享链接</span><span>版本回看</span></div>
+  <p>示例综合评分：<span class="score">8.5</span> / 10.0</p>
+  <a class="go" href="reviews/review-cloud.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">🔐</span><div><h3>示例密码管理器</h3><div class="sub">账号 / 密码</div></div></div>
+  <p>集中保存账号密码、生成强密码并在需要时自动填充的安全工具。</p>
+  <div class="tags"><span>强密码生成</span><span>保险箱</span><span>自动填充</span></div>
+  <p>示例综合评分：<span class="score">8.7</span> / 10.0</p>
+  <a class="go" href="reviews/review-password.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">🎨</span><div><h3>示例设计工具</h3><div class="sub">图形 / 海报</div></div></div>
+  <p>面向非专业设计师的在线图形工具，可做海报、封面、社媒配图和简单排版。</p>
+  <div class="tags"><span>模板配图</span><span>图层编辑</span><span>导出图片</span></div>
+  <p>示例综合评分：<span class="score">8.0</span> / 10.0</p>
+  <a class="go" href="reviews/review-design.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">🎬</span><div><h3>示例剪辑工具</h3><div class="sub">视频剪辑</div></div></div>
+  <p>面向入门创作者的视频剪辑工具，支持片段裁剪、字幕、配乐与基础转场。</p>
+  <div class="tags"><span>裁剪拼接</span><span>字幕配乐</span><span>基础转场</span></div>
+  <p>示例综合评分：<span class="score">7.9</span> / 10.0</p>
+  <a class="go" href="reviews/review-video.html">查看评测 →</a>
+</article><article class="card">
+  <div class="row"><span class="emo">💻</span><div><h3>示例编程助手</h3><div class="sub">代码辅助</div></div></div>
+  <p>在编辑器内提供代码解释、片段生成和修改建议的辅助工具，需人工复核结果。</p>
+  <div class="tags"><span>代码解释</span><span>片段建议</span><span>报错排查</span></div>
+  <p>示例综合评分：<span class="score">8.3</span> / 10.0</p>
+  <a class="go" href="reviews/review-code.html">查看评测 →</a>
+</article></div>
+  </section>
+
+  <section style="margin-top:34px">
+    <h2>📝 选型指南与百科</h2>
+    <div class="cards" style="margin-top:18px"><div class="card"><h2>📝 选型指南</h2><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>选型指南</span><span>12月9日</span></div>
+<h3><a href="software-choosing-guide-2026.html" style="color:inherit;text-decoration:none">怎么选适合自己的软件服务</a></h3>
+<p>先明确使用场景、人数和预算，再核对功能边界与数据归属，不要只看首页宣传图。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>计费模式</span><span>12月8日</span></div>
+<h3><a href="free-vs-paid-2026.html" style="color:inherit;text-decoration:none">免费版和付费版差在哪</a></h3>
+<p>免费版适合验证流程和轻度使用；付费版通常放宽人数、容量、历史记录和高级导出限制。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>计费模式</span><span>12月7日</span></div>
+<h3><a href="pricing-model-comparison-2026.html" style="color:inherit;text-decoration:none">订阅制与买断制怎么选</a></h3>
+<p>订阅制按月或按年付费，持续更新；买断制一次付费取得当前版本，但后续升级通常另收费。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>安全合规</span><span>12月6日</span></div>
+<h3><a href="data-privacy-checklist.html" style="color:inherit;text-decoration:none">选软件前的数据隐私检查清单</a></h3>
+<p>核对账号注册信息、数据存储与导出权限、第三方分享范围，敏感信息不要随手填入不确定的工具。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>数据管理</span><span>12月5日</span></div>
+<h3><a href="backup-strategy-guide.html" style="color:inherit;text-decoration:none">数据备份与迁移怎么做</a></h3>
+<p>重要文件至少保留一份本地备份和一份异地备份，迁移前先导出清单并校验文件能否正常打开。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>团队协作</span><span>12月4日</span></div>
+<h3><a href="team-collaboration-tool.html" style="color:inherit;text-decoration:none">团队协作工具选型要点</a></h3>
+<p>协作工具要看任务流转、权限分配、通知规则和与现有流程的匹配度，而不是功能越多越好。</p></div></div><div class="card"><h2>📝 选型指南</h2><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>工具评测</span><span>12月3日</span></div>
+<h3><a href="note-taking-tool-review.html" style="color:inherit;text-decoration:none">笔记工具该看哪些指标</a></h3>
+<p>检索速度、标签组织、多端同步和导出格式，比花哨的界面更影响长期使用体验。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>工具评测</span><span>12月2日</span></div>
+<h3><a href="project-management-tool.html" style="color:inherit;text-decoration:none">项目管理工具对比要点</a></h3>
+<p>看板、列表、甘特图、负责人和截止日期是基础项，复杂流程再考虑自动化与报表。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>安全工具</span><span>12月1日</span></div>
+<h3><a href="password-manager-guide.html" style="color:inherit;text-decoration:none">密码管理器使用入门</a></h3>
+<p>先设置一个强主密码，再逐步导入旧账号并开启自动填充，最后定期检查重复密码。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>工具评测</span><span>11月30日</span></div>
+<h3><a href="pdf-tool-comparison.html" style="color:inherit;text-decoration:none">PDF 工具功能对比</a></h3>
+<p>合并、拆分、转换、批注、填表单和 OCR 是常见功能，按自己最高频的 PDF 需求选择。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>行业观察</span><span>11月29日</span></div>
+<h3><a href="design-tool-2026.html" style="color:inherit;text-decoration:none">设计工具选型趋势</a></h3>
+<p>在线设计工具继续向模板化、协作化和快速出稿靠拢，专业精细绘制仍偏向桌面软件。</p></div><div style="padding:12px 0;border-top:1px solid var(--line)">
+<div class="tags" style="margin:0 0 6px"><span>创作工具</span><span>11月28日</span></div>
+<h3><a href="video-editor-2026.html" style="color:inherit;text-decoration:none">剪辑工具入门要点</a></h3>
+<p>入门剪辑先看裁剪拼接、字幕配乐、导出格式和稳定性，特效数量不是第一优先级。</p></div></div></div>
+  </section>
+
+  <section style="margin-top:34px">
+    <h2>⚖️ 横向对比表</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>示例产品</th><th>类别</th><th>功能</th><th>易用</th><th>稳定</th><th>综合</th></tr></thead>
+      <tbody><tr><td>🗂️ 示例办公套件</td><td>文档 / 表格 / 演示</td><td>8.5</td><td>8.2</td><td>8.7</td><td class='score'>8.6</td></tr><tr><td>📝 示例笔记工具</td><td>笔记 / 知识管理</td><td>8.3</td><td>7.9</td><td>8.5</td><td class='score'>8.4</td></tr><tr><td>📋 示例项目管理</td><td>任务 / 协作看板</td><td>8.4</td><td>7.8</td><td>8.2</td><td class='score'>8.2</td></tr><tr><td>☁️ 示例云盘</td><td>同步 / 备份</td><td>8.3</td><td>8.6</td><td>8.6</td><td class='score'>8.5</td></tr><tr><td>🔐 示例密码管理器</td><td>账号 / 密码</td><td>8.6</td><td>8.0</td><td>8.8</td><td class='score'>8.7</td></tr><tr><td>🎨 示例设计工具</td><td>图形 / 海报</td><td>7.9</td><td>8.1</td><td>8.0</td><td class='score'>8.0</td></tr><tr><td>🎬 示例剪辑工具</td><td>视频剪辑</td><td>7.8</td><td>8.0</td><td>7.9</td><td class='score'>7.9</td></tr><tr><td>💻 示例编程助手</td><td>代码辅助</td><td>8.4</td><td>7.7</td><td>8.2</td><td class='score'>8.3</td></tr><tr><td>🗓️ 示例日历待办</td><td>日程 / 提醒</td><td>8.0</td><td>8.5</td><td>8.2</td><td class='score'>8.1</td></tr><tr><td>📄 示例 PDF 工具</td><td>文档处理</td><td>8.1</td><td>8.4</td><td>8.1</td><td class='score'>8.2</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section style="margin-top:34px">
+    <h2>按场景找工具</h2>
+    <div class="cards" style="margin-top:18px"><a class="card" href="reviews/review-office.html"><div class="row"><span class="emo">🗂️</span><div><h3>办公协作</h3><div class="sub">文档、表格与团队任务</div></div></div><div class="go">进入 →</div></a><a class="card" href="reviews/review-note.html"><div class="row"><span class="emo">📝</span><div><h3>笔记知识</h3><div class="sub">记录、整理与检索</div></div></div><div class="go">进入 →</div></a><a class="card" href="reviews/review-password.html"><div class="row"><span class="emo">🔐</span><div><h3>密码安全</h3><div class="sub">强密码与账号管理</div></div></div><div class="go">进入 →</div></a><a class="card" href="reviews/review-cloud.html"><div class="row"><span class="emo">☁️</span><div><h3>云盘备份</h3><div class="sub">文件同步与异地备份</div></div></div><div class="go">进入 →</div></a><a class="card" href="reviews/review-design.html"><div class="row"><span class="emo">🎨</span><div><h3>设计剪辑</h3><div class="sub">海报封面与短视频</div></div></div><div class="go">进入 →</div></a><a class="card" href="reviews/review-code.html"><div class="row"><span class="emo">💻</span><div><h3>编程助手</h3><div class="sub">代码解释与片段建议</div></div></div><div class="go">进入 →</div></a></div>
+  </section>
+
+  <section style="margin-top:34px">
+    <h2>新手选型四件事</h2>
+    <div class="cards" style="margin-top:18px">
+      <div class="card"><h3>1. 先明确高频任务</h3><p>写下最常用的三件事，再对照工具功能，避免为用不上的能力付费。</p></div>
+      <div class="card"><h3>2. 核对数据导出</h3><p>确认资料能以通用格式导出，避免长期使用后被单一平台绑定。</p></div>
+      <div class="card"><h3>3. 试用真实流程</h3><p>用自己的示例资料跑通一次主流程，观察同步、权限和通知是否清楚。</p></div>
+      <div class="card"><h3>4. 留意隐私边界</h3><p>敏感信息不随手填入不确定的工具，共享链接用完及时收回权限。</p></div>
+    </div>
+  </section>
+
+  <section style="margin-top:34px">
+    <h2>🕒 最近更新</h2>
+    <ul style="margin-top:12px"><li><time>12月9日</time>怎么选适合自己的软件服务</li><li><time>12月8日</time>免费版和付费版差在哪</li><li><time>12月7日</time>订阅制与买断制怎么选</li><li><time>12月6日</time>选软件前的数据隐私检查清单</li><li><time>12月5日</time>数据备份与迁移怎么做</li></ul>
+  </section>
+
+  <div class="note">本站为演示站点：所列品牌名称、评分、价格与套餐均为示例占位，不提供注册返利、优惠码、购买链接或第三方社媒引流。正式上线前请替换为真实、合规并经过核实的内容。</div>
 </div>
-
-<!-- ===== Hero ===== -->
-<div class="hero" id="top">
-  <div class="container">
-    <span class="hero-badge">📊 榜单与评测定期更新 · 最近测试：2026年12月7日</span>
-    <h1>找到你的<span class="grad">靠谱选择</span><br>真实数据说话</h1>
-    <p class="hero-sub">长期实测体验 · 关键指标逐项验证 · 多场景横向对比，只收录真正用过的优质服务。</p>
-    <p class="hero-note">本站为演示模板，品牌、评分与价格均为示例占位，不构成购买建议。</p>
-    <div class="hero-cta">
-      <a class="btn btn-buy" href="rankings.html">🏆 查看完整排行榜</a>
-      <a class="btn btn-ghost" href="#recommend">📋 精选推荐</a>
-      <a class="btn btn-ghost" href="tutorials.html">📖 新手入门教程</a>
-      <a class="btn btn-ghost" href="airport-error-center.html">🛠 常见故障排查</a>
-    </div>
-    <div class="hero-stats">
-      <div class="hstat"><b>32+</b><span>已测评示例品牌</span></div>
-      <div class="hstat"><b>180天</b><span>持续跟踪周期</span></div>
-      <div class="hstat"><b>99%</b><span>数据真实性</span></div>
-      <div class="hstat"><b>月更新</b><span>测评数据频率</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="container layout">
-
-  <!-- ===== 左侧栏 ===== -->
-  <aside class="side" aria-label="热议话题">
-    <div class="panel">
-      <h2><span class="dot"></span>🔥 热议话题</h2>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">娱乐</span><time>12月6日</time></div>
-        <h3><a href="blog-airport-2026-analysis.html">某新片预告发布，影迷热议阵容与剧情走向（示例）</a></h3>
-        <p>预告上线后社交平台讨论量攀升，本期梳理观众最关心的几个看点。</p>
-      </article>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">明星</span><time>12月5日</time></div>
-        <h3><a href="blog-ai-model-comparison-2026.html">年度颁奖礼红毯造型盘点，这些搭配最出片（示例）</a></h3>
-        <p>从配色到版型，聊聊红毯造型里值得借鉴的思路。</p>
-      </article>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">影视</span><time>12月4日</time></div>
-        <h3><a href="blog-ai-coding-honest.html">热门剧集第二季官宣，档期与看点一览（示例）</a></h3>
-        <p>续集回归信息汇总，附首播时间与主要角色回顾。</p>
-      </article>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">音乐</span><time>12月3日</time></div>
-        <h3><a href="blog-ai-agent-2026.html">新专辑上线后话题热度攀升，口碑分化引讨论（示例）</a></h3>
-        <p>整理乐评区里认可度较高与争议较大的曲目。</p>
-      </article>
-    </div>
-    <div class="panel">
-      <h2><span class="dot"></span>📌 本周热议榜</h2>
-      <ol class="rank-list">
-        <li><span class="no">1</span><a href="#recommend">本月榜单更新解读：评分怎么变的</a></li>
-        <li><span class="no">2</span><a href="cheap-airport-2026.html">性价比档位怎么挑不踩坑</a></li>
-        <li><span class="no">3</span><a href="#guide">新手入手前必看的四件事</a></li>
-        <li><span class="no">4</span><a href="airport-connection-troubleshooting-2026.html">连不上时的常见问题排查</a></li>
-      </ol>
-    </div>
-  </aside>
-
-  <!-- ===== 主内容 ===== -->
-  <main class="main-col">
-
-    <!-- 公告 -->
-    <section id="news">
-      <div class="sec-head reveal"><h2>🔔 最新公告</h2></div>
-      <div class="news-grid">
-        <article class="news-card">
-          <div class="meta"><span class="tag n-new">NEW</span><time>12月3日</time></div>
-          <h3><a href="reviews/review-lumo.html">【12月新增】示例品牌 A 评测：动态倍率设计，平峰省流（示例）</a></h3>
-          <p>2026 年新上榜产品，线路与套餐结构清晰。示例价 ¥29/月起，优惠码 <span class="code">demo10</span> 立减 ¥10。</p>
-        </article>
-        <article class="news-card">
-          <div class="meta"><span class="tag n-hot">HOT</span><time>12月2日</time></div>
-          <h3><a href="clash-airport-2026.html">【12月整理】兼容主流客户端的优质产品清单（附对比与指南）</a></h3>
-          <p>附对比表格、导入教程与选购指南，覆盖各价位段，新手可按预算对号入座。</p>
-        </article>
-        <article class="news-card">
-          <div class="meta"><span class="tag n-update">UPDATE</span><time>11月30日</time></div>
-          <h3><a href="reviews/review-jielianyun.html">【11月复核】示例品牌 B：专线线路，多平台内容适配良好</a></h3>
-          <p>采用专线与中转优化，晚高峰实测表现稳定。示例价 ¥15/月起，不限设备数。</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- 精选推荐 -->
-    <section id="recommend">
-      <div class="sec-head reveal">
-        <h2>2026 年最值得入手的推荐</h2>
-        <p>经过持续追踪，以下产品在稳定性、速度和性价比方面综合表现最佳（示例数据）。</p>
-      </div>
-
-      <div class="notice">
-        <h3>⚠️ 购买前必看：防风险三原则</h3>
-        <ol>
-          <li>坚持<strong>月付</strong>，不囤年费套餐；</li>
-          <li>准备<strong>至少 2 家</strong>备用方案；</li>
-          <li>单次充值不超过 <strong>¥100</strong>，降低突发损失。</li>
-        </ol>
-      </div>
-
-      <div class="meta-row">
-        <span>🔄 <b>公平轮换</b>：排名每天 0 点更新 · 下次更新：2026-12-07</span>
-        <span>🔒 <b>独立声明</b>：排序基于长期跟踪记录，不接受付费改分。</span>
-      </div>
-
-      <div class="chips">
-        <a class="chip" href="cheap-airport-under-10yuan-2026.html">💰 月付10元以内</a>
-        <a class="chip" href="cheap-airport-2026.html">👥 学生党首选</a>
-        <a class="chip" href="annual-airport-recommendations-2026.html">📅 年付机场推荐</a>
-        <a class="chip" href="annual-airport-recommendations-2026.html">💰 高性价比年付</a>
-        <a class="chip" href="gaming-vpn-airport-recommendations-2026.html">🎮 游戏加速器推荐</a>
-        <a class="chip" href="iplc-airport-comparison-2026.html">⚡ 低延迟推荐</a>
-        <a class="chip" href="iplc-airport-comparison-2026.html">⚡ IPLC专线对比</a>
-        <a class="chip" href="methodology.html">🔍 真专线识别</a>
-        <a class="chip" href="chatgpt-native-ip-airport-2026.html">🤖 ChatGPT原生IP</a>
-        <a class="chip" href="chatgpt-airport-2026.html">🤖 AI专用推荐</a>
-        <a class="chip" href="clash-v2ray-setup-tutorial-2026.html">📖 客户端配置教程</a>
-        <a class="chip" href="1yuan-airport-2026.html">🎯 1元试用推荐</a>
-      </div>
-
-      <div class="picks">
-        <article class="pick reveal" id="card-huanyuyun">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-1">🌏</span>
-              <div><h3>示例寰宇</h3><div class="sub">IPLC专线 · 不限时套餐</div></div>
-            </div>
-            <span class="badge gold">编辑推荐 #1</span>
-          </div>
-          <div class="status">新测评</div>
-          <div class="tags"><span>IPLC专线</span><span>流媒体适配</span><span>不限时流量</span><span>三网优化</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.8</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>12ms</b><span>参考延迟</span></div>
-            <div class="metric"><b>780+</b><span>实测Mbps</span></div>
-            <div class="metric"><b>三网优化</b><span>线路特征</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥28<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-huanyuyun.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-jiuyun">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-2">☁️</span>
-              <div><h3>示例九云</h3><div class="sub">海外中转 · 主流协议 · 超低价</div></div>
-            </div>
-            <span class="badge">推荐 #2</span>
-          </div>
-          <div class="status">正常运行</div>
-          <div class="tags"><span>海外中转</span><span>AI适配</span><span>超低价</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.7</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-            <div class="metric"><b>280+</b><span>晚高峰Mbps</span></div>
-            <div class="metric"><b>待观察</b><span>长期稳定性</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥6<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-jiuyun.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-yuntu">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-3">🗺️</span>
-              <div><h3>示例云图</h3><div class="sub">金融级专线 · 1倍率无陷阱</div></div>
-            </div>
-            <span class="badge">推荐 #3</span>
-          </div>
-          <div class="status">强烈推荐</div>
-          <div class="tags"><span>金融级专线</span><span>倍率透明</span><span>优惠码 yt88</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.2</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>低延迟</b><span>专线接入</span></div>
-            <div class="metric"><b>稳定</b><span>24H保证</span></div>
-            <div class="metric"><b>1x</b><span>节点倍率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥20<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-yuntu.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-kunpeng">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-4">🦅</span>
-              <div><h3>示例鲲鹏</h3><div class="sub">1元套餐 · 全站极速1倍率</div></div>
-            </div>
-            <span class="badge">性价比 #1</span>
-          </div>
-          <div class="status">性价比 #1</div>
-          <div class="tags"><span>1元试用</span><span>AI适配</span><span>1.0倍率</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.1</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>1元</b><span>试用套餐</span></div>
-            <div class="metric"><b>99GB</b><span>12元/月</span></div>
-            <div class="metric"><b>1.0x</b><span>全站倍率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥1<small>起/月</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-kunpeng.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-shunyun">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-5">⚡</span>
-              <div><h3>示例云帆</h3><div class="sub">中转+专线 · 套餐灵活 · 年付实惠</div></div>
-            </div>
-            <span class="badge">推荐 #5</span>
-          </div>
-          <div class="status">正常运行</div>
-          <div class="tags"><span>中转+专线</span><span>节点丰富</span><span>年付低价</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">9.0</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>35ms</b><span>平均延迟</span></div>
-            <div class="metric"><b>700+</b><span>晚高峰Mbps</span></div>
-            <div class="metric"><b>99.2%</b><span>30日可用率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥16<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-shunyun.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-jisu">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-6">⚡</span>
-              <div><h3>示例极速</h3><div class="sub">三网精品 · 主流协议</div></div>
-            </div>
-            <span class="badge">推荐 #6</span>
-          </div>
-          <div class="status">正常运行</div>
-          <div class="tags"><span>精品线路</span><span>原生IP</span><span>28+地区</span></div>
-          <div class="score-line"><span class="stars">★★★★★</span><span class="score">8.9</span><span class="den">/ 10.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-            <div class="metric"><b>900+</b><span>晚高峰Mbps</span></div>
-            <div class="metric"><b>99.5%</b><span>30日可用率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥30<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-jisu.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-jindou">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-7">☁️</span>
-              <div><h3>示例筋斗</h3><div class="sub">专线 · 三网优化 · 原生IP</div></div>
-            </div>
-            <span class="badge">性价比 #2</span>
-          </div>
-          <div class="status">资料收录</div>
-          <div class="tags"><span>专线</span><span>多端适配</span><span>低价套餐</span></div>
-          <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.5</span><span class="den">/ 5.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>22ms</b><span>平均延迟</span></div>
-            <div class="metric"><b>600+</b><span>晚高峰Mbps</span></div>
-            <div class="metric"><b>99.4%</b><span>30日可用率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥16<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-jindou.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="pick reveal" id="card-jielianyun">
-          <div class="pick-top">
-            <div class="pick-id">
-              <span class="pick-icon pi-8">⚡</span>
-              <div><h3>示例极云</h3><div class="sub">专线 · 全适配 · AI原生</div></div>
-            </div>
-            <span class="badge">推荐 #8</span>
-          </div>
-          <div class="status">正常运行</div>
-          <div class="tags"><span>专线</span><span>4K视频</span><span>AI全适配</span></div>
-          <div class="score-line"><span class="stars">★★★★☆</span><span class="score">4.6</span><span class="den">/ 5.0</span></div>
-          <div class="metrics">
-            <div class="metric"><b>28ms</b><span>平均延迟</span></div>
-            <div class="metric"><b>420+</b><span>晚高峰Mbps</span></div>
-            <div class="metric"><b>98%</b><span>30日可用率</span></div>
-          </div>
-          <div class="pick-foot">
-            <div class="price">¥15<small>/月起</small></div>
-            <div class="pick-actions">
-              <a class="btn btn-detail" href="reviews/review-jielianyun.html">详情</a>
-              <span class="btn btn-buy">立即入手 →</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 最新内容 -->
-    <section id="blog">
-      <div class="sec-head reveal">
-        <h2>📝 最新内容</h2>
-        <p>使用技巧、行业观察与科普百科，持续更新。</p>
-      </div>
-      <div class="blog-cols">
-        <div class="blog-box">
-          <h2>🔍 市场观察</h2>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">协议对比</span><time>12月6日</time></div>
-            <h3><a href="airport-protocol-comparison-2026.html">主流协议怎么选：速度、稳定性与抗干扰能力对比</a></h3>
-            <p>深度对比常见协议的差异，帮你根据使用场景选对方案。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">风险分析</span><time>12月6日</time></div>
-            <h3><a href="why-airports-shut-down-2026.html">服务为什么会停运？行业倒闭原因深度剖析</a></h3>
-            <p>从运营成本到合规风险，梳理服务频繁停运背后的真实原因。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">计费模式</span><time>12月6日</time></div>
-            <h3><a href="airport-pricing-model-comparison-2026.html">按量付费 vs 包月套餐：计费模式选择指南</a></h3>
-            <p>根据使用场景选对计费方式，轻松省下一半钱。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">测速工具</span><time>12月6日</time></div>
-            <h3><a href="airport-speed-test-tools-2026.html">如何准确测试速度：常用测速工具与方法推荐</a></h3>
-            <p>结合 SpeedTest、Fast.com 与视频实测，避免被假速度忽悠。</p>
-          </article>
-        </div>
-        <div class="blog-box">
-          <h2>📚 使用指南与技术科普</h2>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">月报</span><time>10月15日</time></div>
-            <h3><a href="airport-monthly-report-oct-2026.html">2026年10月行业月报：低价套餐内卷，1元档批量出现</a></h3>
-            <p>样本复核、榜单更新、大流量套餐观察与低价风险提示。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">套餐解读</span><time>11月5日</time></div>
-            <h3><a href="airport-traffic-multiplier-guide-2026.html">流量倍率怎么看？订阅套餐避坑指南</a></h3>
-            <p>看懂倍率扣费、结转规则与实际使用成本，避免只看标称流量。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">节点选择</span><time>11月5日</time></div>
-            <h3><a href="airport-node-selection-guide-2026.html">节点怎么选？地区、协议与使用场景完整指南</a></h3>
-            <p>按网页浏览、视频、AI 和游戏场景选择节点，不盲目追求数量。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">故障排查</span><time>11月5日</time></div>
-            <h3><a href="airport-connection-troubleshooting-2026.html">连不上怎么办？订阅失效排查清单</a></h3>
-            <p>从订阅链接、客户端、系统配置到线路，按顺序定位连接问题。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">市场分析</span><time>7月9日</time></div>
-            <h3><a href="blog-airport-2026-analysis.html">2026 行业格局观察：谁在上升、谁在回落</a></h3>
-            <p>细分方向崛起、老牌产品回落，行业格局持续洗牌。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">晚高峰测试</span><time>7月8日</time></div>
-            <h3><a href="blog-airport-speed-2026.html">晚高峰速度实测对比：真实数据而非营销口径</a></h3>
-            <p>视频、下载等真实场景对比，反映高峰期实际体验。</p>
-          </article>
-          <article class="blog-item">
-            <div class="b-meta"><span class="b-tag">客户端对比</span><time>8月10日</time></div>
-            <h3><a href="mobile-client-comparison-2026.html">跨境加速客户端横评：热门工具功能对比</a></h3>
-            <p>全平台主流客户端功能、协议支持与上手难度完整对比。</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 对比表 -->
-    <section id="compare">
-      <div class="sec-head reveal">
-        <h2>横向对比</h2>
-        <p>多维度数据一览，快速找到最适合你的产品。</p>
-      </div>
-      <div class="table-wrap reveal">
-        <table>
-          <thead>
-            <tr><th>品牌</th><th>月付价格</th><th>线路类型</th><th>流媒体适配</th><th>AI 适配</th><th>晚高峰速度</th><th>综合评级</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>⚡ 示例云帆</td><td>¥16起</td><td>中转+专线</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>700+ Mbps</td><td class="grade">B+</td></tr>
-            <tr><td>🌏 示例寰宇</td><td>¥28起</td><td>IPLC专线</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>780+ Mbps</td><td class="grade">A</td></tr>
-            <tr><td>☁️ 示例筋斗</td><td>¥16起</td><td>IEPL/IPLC专线</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>600+ Mbps</td><td class="grade">A</td></tr>
-            <tr><td>☁️ 示例九云</td><td>¥6起</td><td>海外中转</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>280+ Mbps</td><td class="grade">B+</td></tr>
-            <tr><td>⚡ 示例极速</td><td>¥30起</td><td>精品线路</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>900+ Mbps</td><td class="grade">B+</td></tr>
-            <tr><td>☁️ 示例宝云</td><td>¥4起</td><td>海外中转</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td><td>280 Mbps</td><td class="grade">B</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- 场景 -->
-    <section id="scenes">
-      <div class="sec-head reveal">
-        <h2>按场景找产品</h2>
-        <p>不同需求，不同最优解，按使用场景直接进入对应分类。</p>
-      </div>
-      <div class="scene-grid">
-        <a class="scene-card" href="chatgpt-airport-2026.html"><div class="emo">🤖</div><h3>AI 工具适配</h3><p>原生IP · 稳定访问 Plus</p></a>
-        <a class="scene-card" href="netflix-airport-2026.html"><div class="emo">🎬</div><h3>视频平台适配</h3><p>4K 流媒体 · 原生适配</p></a>
-        <a class="scene-card" href="tiktok-airport-2026.html"><div class="emo">📱</div><h3>跨境运营场景</h3><p>家宽原生IP · 多账号稳定</p></a>
-        <a class="scene-card" href="1yuan-airport-2026.html"><div class="emo">💰</div><h3>1元试用</h3><p>超低价 · 实测避坑</p></a>
-        <a class="scene-card" href="cheap-airport-2026.html"><div class="emo">💰</div><h3>便宜优选</h3><p>¥20 内 · 性价比对比</p></a>
-        <a class="scene-card" href="compare.html"><div class="emo">⚖️</div><h3>横向对比表</h3><p>多家产品全维度对比</p></a>
-        <a class="scene-card" href="methodology.html"><div class="emo">🔬</div><h3>测评方法论</h3><p>如何测速 · 评分标准</p></a>
-      </div>
-    </section>
-
-    <!-- 新手必看 -->
-    <section id="guide">
-      <div class="sec-head reveal">
-        <h2>新手必看</h2>
-        <p>购买之前，你必须知道的四件事。</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><div class="emo">📅</div><h3>坚持月付</h3><p>行业风险较高，月付虽单价稍贵，但可将单次损失控制在最低，切勿一次性充值长期大套餐。</p></div>
-        <div class="step reveal"><div class="emo">🔄</div><h3>备用方案必备</h3><p>不要只用一家，准备 2-3 家不同价位方案，主力 + 备用搭配，避免单点故障完全断网。</p></div>
-        <div class="step reveal"><div class="emo">🌙</div><h3>晚高峰才是真相</h3><p>测速尽量选晚上 8-11 点高峰时段，白天任何服务都快，高峰表现才真实反映线路质量。</p></div>
-        <div class="step reveal"><div class="emo">🔒</div><h3>注册保护隐私</h3><p>注册与支付注意个人信息保护，选择正规方式，避免泄露敏感信息。</p></div>
-      </div>
-    </section>
-
-    <!-- 主编精选 -->
-    <section id="featured">
-      <div class="sec-head reveal">
-        <h2>⚡ 主编精选</h2>
-        <p>不知道选哪家？三种需求，三个答案（示例数据）。</p>
-      </div>
-      <div class="pick2-grid">
-        <article class="pick2 reveal">
-          <div class="medal">🥇</div>
-          <h3>示例云帆</h3>
-          <div class="sub">综合最强推荐 · 节点丰富 · 套餐灵活</div>
-          <ul><li>晚高峰表现稳定</li><li>套餐档位选择多</li></ul>
-          <span class="btn btn-detail">立即查看 →</span>
-        </article>
-        <article class="pick2 reveal">
-          <div class="medal">🗺️</div>
-          <h3>示例云图</h3>
-          <div class="sub">专线接入 · 1倍率无陷阱</div>
-          <ul><li>全节点统一倍率 · 透明计费</li><li>优惠码：<span class="code">yt88</span>（¥20起）</li></ul>
-          <span class="btn btn-detail">立即查看 →</span>
-        </article>
-        <article class="pick2 reveal">
-          <div class="medal">🦅</div>
-          <h3>示例鲲鹏</h3>
-          <div class="sub">大流量 · 性价比之王</div>
-          <ul><li>1元试用门槛极低 · 12元/月99GB</li><li>优惠码：<span class="code">kp2026</span>（¥12起）</li></ul>
-          <span class="btn btn-detail">立即查看 →</span>
-        </article>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq">
-      <div class="sec-head reveal" style="text-align:center">
-        <h2>常见问题</h2>
-        <p>选购前先看这几个问题，真实疑问直接回答。</p>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button class="faq-q">这类订阅服务和传统 VPN 有什么区别？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>两者目标相近，均通过加密通道改变出口网络出口；订阅制服务通常基于常见代理协议，速度与延迟表现更好，需要搭配对应客户端使用。具体协议差异可参考<a href="airport-protocol-comparison-2026.html" style="color:var(--orange-d)">协议对比文章 →</a>。</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">2026 年综合最稳的是哪一家？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>按稳定性、速度与价格综合平衡，榜单前列的专线类产品更值得优先观察；没有适合所有人的唯一答案，建议结合自己的预算与使用场景对照<a href="compare.html" style="color:var(--orange-d)">横向对比表 →</a>选择。</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">晚高峰为什么变慢？怎么避免？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>晚高峰国际出口带宽被大量用户同时占用，共享带宽容易拥堵；专线类产品为独享国际信道，受高峰影响更小。经常在晚上使用的话，建议优先考虑专线档位。</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">IEPL 和 IPLC 专线哪个更好？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>两者均为跨境专线，延迟与稳定性各有优势，普通用户体验差距不大；对你来说，“有专线”比纠结两者区别更重要。详细对比可查看<a href="wiki-iplc-vs-iepl.html" style="color:var(--orange-d)">IPLC vs IEPL 科普文章 →</a>。</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">套餐流量不够用了怎么办？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>① 升级到更大档位，大套餐折算单价通常更低；② 购买加餐流量包；③ 同时保留两家，日常用性价比款，高峰期切换到流量更足的套餐。</p></div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q">服务停运了怎么办？怎么防范损失？<span class="arrow">▼</span></button>
-          <div class="faq-a"><p>① 坚持月付原则，单次充值不超过 ¥100；② 优先选择运营时间较长、有长期记录的产品；③ 同时保有 1-2 家备用方案；④ 关注站点公告，异常变动会在第一时间提示。完整对比见<a href="compare.html" style="color:var(--orange-d)">横向对比表 →</a>。</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 预警 -->
-    <section id="warn">
-      <div class="sec-head reveal">
-        <h2>⚠️ 风险预警</h2>
-        <p>以下品牌已出现异常或停运记录，请勿充值（示例演示）。</p>
-      </div>
-      <div class="warn-grid">
-        <div class="warn-card"><time>12月3日</time><h3>【已停运】示例观澜云</h3><p>开业当天即停运，主动退款后端失联，新站建议观察长期表现，切勿囤年付。</p></div>
-        <div class="warn-card"><time>5月8日</time><h3>【已停运】示例 XX 加速器</h3><p>官网无法访问，交流群已解散，请勿充值。</p></div>
-        <div class="warn-card"><time>5月6日</time><h3>【风险提示】某低价品牌</h3><p>近期多次宕机，用户反馈客服失联，谨慎购买。</p></div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== 右侧栏 ===== -->
-  <aside class="side" aria-label="国际速览">
-    <div class="panel">
-      <h2><span class="dot"></span>🌍 国际速览</h2>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">国际</span><time>12月6日</time></div>
-        <h3><a href="blog-ar-glasses-2026.html">海外科技新品发布会看点汇总：值得关注的几类趋势（示例）</a></h3>
-        <p>梳理发布会上与日常使用相关的功能、价格与体验变化。</p>
-      </article>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">国际</span><time>12月5日</time></div>
-        <h3><a href="blog-ai-jobs-reality.html">多国出行与消费趋势观察：哪些品类热度在上升（示例）</a></h3>
-        <p>结合公开榜单与消费数据，整理近期升温的方向。</p>
-      </article>
-      <article class="side-item">
-        <div class="meta"><span class="s-tag">国际</span><time>12月4日</time></div>
-        <h3><a href="blog-ai-hallucination-truth.html">海外流媒体年度热度榜出炉，这些内容讨论度最高（示例）</a></h3>
-        <p>按地区与类型整理榜单，附观众口碑对比。</p>
-      </article>
-    </div>
-    <div class="panel">
-      <h2><span class="dot"></span>🕒 最近更新</h2>
-      <ul class="timeline">
-        <li><time>2026-12-07</time>榜单复核：8 家示例产品评分与状态更新</li>
-        <li><time>2026-12-06</time>新增《协议怎么选》科普文章</li>
-        <li><time>2026-12-05</time>对比表补充售后维度与评级</li>
-        <li><time>2026-12-03</time>新手上线路线四原则上线</li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h2><span class="dot"></span>💡 更新节奏</h2>
-      <p style="font-size:13px;color:var(--ink2)">左右两栏的话题与新闻可定期替换：每次更新加一条带日期的条目，搜索引擎会持续抓取新内容。</p>
-    </div>
-  </aside>
-</div>
-
-<!-- ===== 页脚 ===== -->
-<footer>
-  <div class="container foot-inner">
-    <div>
-      <div class="logo" style="margin-bottom:10px"><span class="logo-mark">豪</span><span>阿豪评测</span></div>
-      <div class="disc">本站为演示模板，所列品牌名称、评分、价格、流量与优惠码均为示例占位数据，不构成任何购买建议。正式上线前请替换为真实、合规并经过核实的内容，并遵守所在地法律法规与所发布平台的政策。</div>
-    </div>
-    <div>© <span id="year"></span> 阿豪评测 · 保留所有权利<br>榜单月度复核 · 数据仅供参考</div>
-  </div>
-</footer>
-
-<script>
-const navToggle=document.getElementById('navToggle');
-const mobileMenu=document.getElementById('mobileMenu');
-navToggle.addEventListener('click',()=>mobileMenu.classList.toggle('open'));
-mobileMenu.querySelectorAll('a,span').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
-
-document.querySelectorAll('.faq-q').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    const item=btn.parentElement;
-    const ans=item.querySelector('.faq-a');
-    const open=item.classList.contains('open');
-    document.querySelectorAll('.faq-item.open').forEach(o=>{o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;});
-    if(!open){item.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
-  });
-});
-
-const io=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);} });
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body>
+<footer>© 2026 阿豪评测 · 演示站点，品牌、评分与价格均为示例占位</footer></body>
 </html>
