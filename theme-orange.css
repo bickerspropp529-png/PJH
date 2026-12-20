@@ -195,7 +195,7 @@ body { background: #f28b45; color: #17130f; }
 .hero-art.christmas-art { width: 100%; }
 .christmas-svg { display: block; width: min(100%, 480px); height: auto; overflow: visible; filter: drop-shadow(0 18px 18px rgba(105, 53, 19, .12)); }
 .hero-copy { z-index: 2; }
-.hero-tagline { position: absolute; z-index: 3; top: 105px; left: 50%; transform: translateX(-50%); margin: 0; color: #17130f; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.45; font-weight: 750; text-align: center; white-space: nowrap; }
+.hero-tagline { position: absolute; z-index: 3; top: 55px; left: 50%; transform: translateX(-50%); margin: 0; color: #17130f; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.45; font-weight: 750; text-align: center; white-space: nowrap; }
 .news-section { padding-top: 76px; padding-bottom: 82px; }
 .news-section .section-heading { align-items: end; }
 .news-date { color: #39291d; font: 11px 'DM Mono', monospace; white-space: nowrap; padding-bottom: 5px; }
